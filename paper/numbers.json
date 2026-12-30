@@ -1,0 +1,110 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "walk_endpoint",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "limit_at_zero_drives",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "survival_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "survival_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "survival_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "survival_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "survival_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "survival_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "survival_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "survival_8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "positive_at_endpoint",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "fourth_root",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "positive_quarter",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "depth": {
+      "auxiliary": false,
+      "key": "depth",
+      "note": "Depth of the illustrated walk",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "phase_gap": {
+      "auxiliary": false,
+      "key": "phase_gap",
+      "note": "Quarter-phase gap bound at base 16",
+      "ratio": null,
+      "raw": "97/900",
+      "tex": "97/900",
+      "word": null
+    },
+    "quarter_lower": {
+      "auxiliary": false,
+      "key": "quarter_lower",
+      "note": "Quarter-phase value bound at base 16",
+      "ratio": null,
+      "raw": "367/13500",
+      "tex": "367/13{,}500",
+      "word": null
+    },
+    "root_test": {
+      "auxiliary": false,
+      "key": "root_test",
+      "note": "Fourth-root test at the left endpoint",
+      "ratio": null,
+      "raw": "368/441",
+      "tex": "368/441",
+      "word": null
+    }
+  }
+}
