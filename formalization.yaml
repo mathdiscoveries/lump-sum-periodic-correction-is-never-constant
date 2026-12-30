@@ -1,0 +1,244 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Periodic correction to the survival-normalized lump-sum win probability"
+  description: "At each of n-1 independent steps a price is multiplied by u or 1/u with equal probability. Fix a real u > 1 and let cash earn zero. Let p_n be the probability that investing one unit at the first of n dates ends strictly ahead of investing 1/n at each date. Let b_n be the probability that the price stays at or above its start through the last date. As n tends to infinity through all integers, p_n/b_n - log_u(n) follows a continuous 1-periodic function H_u of log_u(n) up to a vanishing error. For every such u, H_u is nonconstant and fails to be real-analytic on the whole line. Its Fourier coefficients satisfy limsup |c_m|^(1/m) = 1 as m tends to positive infinity. Unique normalized entire solutions of two u-difference equations give the Laplace transform of the limiting random variable for x >= 0 and Fourier identities for every nonzero integer frequency. Lean proves 17 of 17 compared statements unconditionally. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/lump-sum-periodic-correction-is-never-constant"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.PR", "q-fin.MF", "math.CA"]
+  msc2020: ["60G50", "39A13", "91G10"]
+
+sources:
+  - title: "Periodic correction to the survival-normalized lump-sum win probability"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.25797758"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25797758"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion archive page. C1 (dca_correction_never_constant_never_analytic) formalizes the main result. C2–C7 formalize Theorem A of sources/target.md, C8–C10 Theorem B and C11–C15 Theorem C. C1–C15 are the compared theorems 1–15 in README.md. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/lump-sum-periodic-correction-is-never-constant."
+  - title: "Asymptotics for Exponential Functionals of Random Walks"
+    authors:
+      - "Wei Xu"
+    id: "https://arxiv.org/abs/2201.02975"
+    type: paper
+    location: "arXiv:2201.02975"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Theorem 2.7 treats fixed test functions with a Lipschitz condition away from zero. The written proof of the expansion (win_probability_expansion) adapts the decomposition at the minimum, a standard tool there, to a threshold that grows with n. Lean does not split the walk at its first minimum. It sums over the value of the minimum and writes the Laplace transform of the normalized sum on each such event as a difference of two expectations for the walk killed at zero (avg_lowInd_exp)."
+  - title: "On the invariant measure of the random difference equation X_n = A_n X_{n-1} + B_n in the critical case"
+    authors:
+      - "Sara Brofferio"
+      - "Dariusz Buraczewski"
+      - "Ewa Damek"
+    id: "https://arxiv.org/abs/0809.1864"
+    type: paper
+    location: "arXiv:0809.1864"
+    relationship: background
+    author_endorsement: n/a
+    note: "Theorem 1.6 gives the limiting mass of the invariant measure over whole periods of the lattice."
+  - title: "On invariant measures of stochastic recursions in a critical case"
+    authors:
+      - "Dariusz Buraczewski"
+    id: "https://arxiv.org/abs/0710.3687"
+    type: paper
+    location: "arXiv:0710.3687"
+    relationship: background
+    author_endorsement: n/a
+    note: "The spread-out condition on the multiplier law that fails for discrete products belongs to Theorem 2.2. Theorem 2.1 recalls the invariant-measure result of Babillot, Bougerol and Elie."
+  - title: "Implicit renewal theory in the arithmetic case"
+    authors:
+      - "Peter Kevei"
+    id: "https://arxiv.org/abs/1609.07339"
+    type: paper
+    location: "arXiv:1609.07339"
+    relationship: background
+    author_endorsement: n/a
+    note: "Related tail asymptotics in the arithmetic case under moment conditions that do not hold here."
+  - title: "A note on the Kesten–Grincevičius–Goldie theorem"
+    authors:
+      - "Peter Kevei"
+    id: "https://arxiv.org/abs/1512.07262"
+    type: paper
+    location: "arXiv:1512.07262"
+    relationship: background
+    author_endorsement: n/a
+    note: "Related tail asymptotics under moment conditions that do not hold here."
+  - title: "Dollar Cost Averaging Returns Estimation"
+    authors:
+      - "Hayden Brown"
+    id: "https://arxiv.org/abs/2112.09807"
+    type: paper
+    location: "arXiv:2112.09807"
+    relationship: background
+    author_endorsement: n/a
+    note: "A log-normal lower bound for the returns of a regular investing schedule under geometric Brownian motion."
+  - title: "A Clarifying Note on Long-Horizon Investment and Dollar-Cost Averaging: An Effective Investment Exposure Perspective"
+    authors:
+      - "Zeusu Sato"
+    id: "https://arxiv.org/abs/2601.06074"
+    type: paper
+    location: "arXiv:2601.06074"
+    relationship: background
+    author_endorsement: n/a
+    note: "Risk and uncertainty of investment schedules, compared by time-integrated invested capital."
+  - title: "Exponential functionals of two random walks and stationary measures of discrete growth processes"
+    authors:
+      - "Zikun Ouyang"
+    id: "https://arxiv.org/abs/2610.19673"
+    type: paper
+    location: "arXiv:2610.19673"
+    relationship: background
+    author_endorsement: n/a
+    note: "Moments of exponential functionals for random walks with geometric or log-gamma increments."
+  - title: "Tail homogeneity of invariant measures of multidimensional stochastic recursions in a critical case"
+    authors:
+      - "Konrad Kolesko"
+    id: "https://doi.org/10.1007/s00440-012-0437-0"
+    type: paper
+    location: "doi:10.1007/s00440-012-0437-0"
+    relationship: background
+    author_endorsement: n/a
+    note: "Invariant measures of multidimensional stochastic recursions in a critical case."
+  - title: "The random difference equation X_n = A_n X_{n-1} + B_n in the critical case"
+    authors:
+      - "Martine Babillot"
+      - "Philippe Bougerol"
+      - "Laure Elie"
+    id: "https://doi.org/10.1214/aop/1024404297"
+    type: paper
+    location: "doi:10.1214/aop/1024404297"
+    relationship: background
+    author_endorsement: n/a
+    note: "The existence of the invariant Radon measure is background, consulted through Theorem 2.1 of Buraczewski (arXiv:0710.3687). Neither proof assumes this result."
+  - title: "The infinite valley for a recurrent random walk in random environment"
+    authors:
+      - "Nina Gantert"
+      - "Yuval Peres"
+      - "Zhan Shi"
+    id: "https://arxiv.org/abs/0708.1739"
+    type: paper
+    location: "arXiv:0708.1739"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "Gantert, Peres and Shi credit Golosov for the almost sure finiteness of the conductance sum in (1.7). For independent fair potential increments of plus or minus log u with fixed real u > 1, this sum has the law of Z. This identification in law is given in prose. C8 (limitVar_facts) independently proves finiteness in this special case by establishing almost sure convergence of both series defining Z."
+  - title: "On unbounded invariant measures of stochastic dynamical systems"
+    authors:
+      - "Sara Brofferio"
+      - "Dariusz Buraczewski"
+    id: "arXiv:1304.7145"
+    type: paper
+    location: "https://arxiv.org/abs/1304.7145"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "A note on a Poissonian functional and a $q$-deformed Dufresne identity"
+    authors:
+      - "Reda Chhaibi"
+    id: "arXiv:1406.5695"
+    type: paper
+    location: "https://arxiv.org/abs/1406.5695"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "The tail of the length of an excursion in a trap of random size"
+    authors:
+      - "Nina Gantert"
+      - "Achim Klenke"
+    id: "arXiv:2111.03028"
+    type: paper
+    location: "https://arxiv.org/abs/2111.03028"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "LumpSumPeriodicCorrectionNeverConstant"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "LumpSumPeriodicCorrectionNeverConstant/Verify.lean"
+  sanity_file: "LumpSumPeriodicCorrectionNeverConstant/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 17
+  exact_claims: 17
+  total_claims: 17
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations: []
+
+status:
+  scope: "All 17 compared statements: 15 claims of the written result and 2 supporting identities for the definitions. No unproved result is assumed."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "The model wrote the statements, the tests and the proofs. Lean checks the proofs and reports the axioms of the public theorems."
+      prompting_notes: "The model worked from the written statement and its written proof."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "Probabilities of the walk are proportions of the 2^(n-1) equally likely sign sequences. The chain Y is built from independent uniform points, and chain_path_law gives its law. The survival probability and the binomial expression b_n are separate definitions, equal for n >= 1 by survProb_eq_centralWeight. The first part of the Lean proof uses another route than the written proof."
+
+review:
+  status: unchecked
+  reviewers: []
+
+alignment:
+  namespace: "LumpSumPeriodicCorrectionNeverConstant"
+  theorems:
+    - name: "dca_correction_never_constant_never_analytic"
+      informal: "For every real u > 1 there is a continuous function H on the line with period 1, not constant and not real-analytic on the whole line, such that p_n divided by the survival probability, minus log_u(n), minus H(log_u(n)), tends to 0 as n tends to infinity. The ratio minus log_u(n) has no limit."
+    - name: "correction_regular"
+      informal: "For u > 1 the expectation in the definition of H_u(s) exists for every real s, and H_u is bounded, continuous and has period 1."
+    - name: "harmonic_limsup"
+      informal: "For u > 1 the Fourier coefficients c_m of H_u satisfy limsup |c_m|^(1/m) = 1 as m tends to plus infinity."
+    - name: "harmonics_nonzero"
+      informal: "For u > 1 the coefficient c_m is nonzero for infinitely many positive integers m, H_u is not constant and not a trigonometric polynomial with period 1, and the fractional part of log_u Z is not uniformly distributed on [0,1)."
+    - name: "correction_not_analytic"
+      informal: "For u > 1, H_u is not real-analytic on the whole line."
+    - name: "limit_points_eq_interval"
+      informal: "For u > 1 the set of limit points of p_n/b_n - log_u(n) is H_u([0,1]), a compact interval of positive length, and the sequence does not converge."
+    - name: "no_analytic_periodic_function"
+      informal: "For u > 1 no real-analytic function T on the line with period 1 satisfies p_n/b_n = log_u(n) + T(log_u(n)) + o(1) as n tends to infinity."
+    - name: "limitVar_facts"
+      informal: "For u > 1 both series in Z converge and Z > 1 almost surely, Z is integrable with expectation 2u(u+1)/(u-1)^2, and P(Z = x) = 0 for every real x."
+    - name: "win_probability_expansion"
+      informal: "For u > 1, p_n/b_n = log_u(n) + H_u(log_u(n)) + o(1) as n tends to infinity through all integers."
+    - name: "win_probability_asymptotic"
+      informal: "For u > 1, p_n is asymptotically equivalent to sqrt(2/pi) log_u(n)/sqrt(n) as n tends to infinity."
+    - name: "exists_unique_entire_solutions"
+      informal: "For u > 1 there is exactly one entire alpha with alpha(0) = 1 and alpha(uz) + alpha(z/u) = 2 e^z alpha(z) for all complex z, and for it exactly one entire beta with beta(0) = 0 and beta(uz) + beta(z/u) = 2 e^z beta(z) - alpha(uz) + alpha(z/u) for all complex z."
+    - name: "wronskian_eq_one"
+      informal: "For u > 1 these alpha and beta satisfy alpha(uz) alpha(z) + beta(uz) alpha(z) - beta(z) alpha(uz) = 1 for all complex z."
+    - name: "laplace_limitVar"
+      informal: "For u > 1 and x >= 0, alpha(x) and alpha(ux) are nonzero and the expectation of exp(-xZ) is 1/(alpha(x) alpha(ux))."
+    - name: "per_mul_self"
+      informal: "For u > 1 and x > 0 the series in Per(x) converges and Per(ux) = Per(x)."
+    - name: "per_harmonics"
+      informal: "For u > 1 and every nonzero integer m, with theta_m = 2 pi m/ln u, the integral over [0,1] of Per(u^w) e^(-2 pi i m w) is Gamma(1 - i theta_m) c_(-m), and c_m is the expectation of Z^(-i theta_m) divided by 2 pi i m."
+    - name: "survProb_eq_centralWeight"
+      informal: "For n >= 1 the probability that the walk is nonnegative at the dates 0, ..., n-1 equals b_n = 2^(1-n) binom(n-1, floor((n-1)/2))."
+    - name: "chain_path_law"
+      informal: "The constructed chain Y follows every finite path y_0 = 0, y_1, ..., y_n with probability equal to the product of the transition probabilities, (i+2)/(2i+2) from i to i+1 and i/(2i+2) from i to i-1."

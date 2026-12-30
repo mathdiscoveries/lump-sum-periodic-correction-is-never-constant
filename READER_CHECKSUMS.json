@@ -1,0 +1,482 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "3e649bbc68ac5771c404c5ea3699e5787e6b398678eb8b924c704631cbe36d9c",
+      "source_lines": 93,
+      "reader_sha256": "6c5e2a32542fbddc4399ce4d4bbd7af8ec8dfa762388308576e162a2892cad65",
+      "reader_lines": 113,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "20d70a1794caf1b9cf56cf0a13e0839589293a216a45c0d1059a07b85f054e93",
+      "source_lines": 10,
+      "reader_sha256": "d4c802cc9f438c79adbe37dadf8a8030abfe832a2644bc797e0e4a1f1a092f69",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "LumpSumPeriodicCorrectionNeverConstant/CdfLimit.lean",
+      "source_sha256": "b2ed918964a4a842eae217fa7a60d2489a6fc45e500cf6741448a6c8504f6c68",
+      "source_lines": 268,
+      "reader_sha256": "b2ed918964a4a842eae217fa7a60d2489a6fc45e500cf6741448a6c8504f6c68",
+      "reader_lines": 268,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "7a0a859391b5acfbce5293987ff5ff789f807f00fd09bbf16eee37b6799ad97f",
+      "dossier_code_sha256": "567cf22670bafc2471c4b77435f2102268ff18d5a1d4062e27e60254e4bc8c11",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "LumpSumPeriodicCorrectionNeverConstant/Defs.lean",
+      "source_sha256": "e40856a46ed135ad9dc52c073ba10a0982e2f9949d82b4ac428d1d386457c8ef",
+      "source_lines": 122,
+      "reader_sha256": "e40856a46ed135ad9dc52c073ba10a0982e2f9949d82b4ac428d1d386457c8ef",
+      "reader_lines": 122,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "999845f7cf58347604b5732317a8111b88b50b880d64f7b95afdcf86fca3b86a",
+      "dossier_code_sha256": "bb60172657f495d1b8b4055e2c7f9f44bf4b0dd8cbcba980d3389299c5e91769",
+      "dossier_doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "mod_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "mod_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "LumpSumPeriodicCorrectionNeverConstant/Expansion.lean",
+      "source_sha256": "417f95b15f3064f8bd706b2508ab09fe7e8655957c9e199077f85a277c09eeb3",
+      "source_lines": 390,
+      "reader_sha256": "417f95b15f3064f8bd706b2508ab09fe7e8655957c9e199077f85a277c09eeb3",
+      "reader_lines": 390,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "d57f26b54b0d111337b376f2edf2d0c55f1acd9cf386bfff1c40b3df4081e676",
+      "dossier_code_sha256": "6d0adb7d239deba4c9836135324d01b019a9e33776d52287e1b61c5d1e5f3b6c",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          331,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "LumpSumPeriodicCorrectionNeverConstant/Extension.lean",
+      "source_sha256": "1abd935bd120810dff823741255a1f677d2fa1d43d850e4c9b4c3d570e0cabaf",
+      "source_lines": 353,
+      "reader_sha256": "1abd935bd120810dff823741255a1f677d2fa1d43d850e4c9b4c3d570e0cabaf",
+      "reader_lines": 353,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "6ac8f51afda5fe28b162c732bb3c4112b99715660b4c1f195faccc743158af8d",
+      "dossier_code_sha256": "28494e36d1b8168d4abd7e91f815aa18bb1739592a8f6b8310a58b647c895b81",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "mod_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          147,
+          false,
+          "decl_doc"
+        ],
+        [
+          180,
+          false,
+          "decl_doc"
+        ],
+        [
+          219,
+          false,
+          "decl_doc"
+        ],
+        [
+          229,
+          false,
+          "decl_doc"
+        ],
+        [
+          278,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "LumpSumPeriodicCorrectionNeverConstant/Main.lean",
+      "source_sha256": "10dfbb2048d86d88af7dc062652678b2fa82fafef423e9094ac0601ade7eaef2",
+      "source_lines": 361,
+      "reader_sha256": "10dfbb2048d86d88af7dc062652678b2fa82fafef423e9094ac0601ade7eaef2",
+      "reader_lines": 361,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "03965e54d5ae2497290d6a1965edd39563a56784d206f6d9e011f3ab796953e2",
+      "dossier_code_sha256": "c8918b59f1fb975b477818a952256ae69726cadb1f9632533332ff1dae99be66",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "mod_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "decl_doc"
+        ],
+        [
+          173,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          208,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "decl_doc"
+        ],
+        [
+          268,
+          false,
+          "decl_doc"
+        ],
+        [
+          276,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "LumpSumPeriodicCorrectionNeverConstant/Solutions.lean",
+      "source_sha256": "bf3638d3b86a89d2656631a5cec92f7d271792e41ec826664184bb340b7934c3",
+      "source_lines": 267,
+      "reader_sha256": "bf3638d3b86a89d2656631a5cec92f7d271792e41ec826664184bb340b7934c3",
+      "reader_lines": 267,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "a059845b8010173d00d01aaa4347ec9e980646a9a29875ee32aa7f6abdf7aa2d",
+      "dossier_code_sha256": "67127533a78e0db4f834462fc5de1f02eb96a25f944573523c436691895e63a7",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "mod_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "LumpSumPeriodicCorrectionNeverConstant/fidelity-packet-record.json",
+      "source_sha256": "690c264611e8338104477f2e6c64d15931f3593f481adf43e89e1a392c7bb46f",
+      "source_lines": 376,
+      "reader_sha256": "dd7f1902d2baa5625d9d6c3e1a9d67f1165893b8b595fdc3b59cc8ca9352188b",
+      "reader_lines": 371,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "LumpSumPeriodicCorrectionNeverConstant/fidelity.json",
+      "source_sha256": "bb43e2a68951daf69bab2d0a74037fb55b1bb4d523f61406644e8c0939ca541e",
+      "source_lines": 636,
+      "reader_sha256": "0e38203c422dfe20ed0220d4a29a1a2e4f3839c9d481db2b79e38f3f5dab5a12",
+      "reader_lines": 619,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+    },
+    {
+      "path": "LumpSumPeriodicCorrectionNeverConstant/receipt.json",
+      "source_sha256": "c52561bd68bd4b10c83e926a63dd49730fad1f14ead982c3b6790867428c4e5c",
+      "source_lines": 4754,
+      "reader_sha256": "2c1bc587ef2f9b937f09ffad2c695213be2cfdacc953da07ddb067fca0894e43",
+      "reader_lines": 4358,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "42c369962bc193eece7810c797371b211e9f9568e6aa7d5f2364613a1ac8f8e2",
+      "source_lines": 163,
+      "reader_sha256": "8e91352d9a9547a617ef991e3e46103739a93695d3057e8f7c5c4965a260a810",
+      "reader_lines": 165,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "1bdb791e886fc663a1f8627cd75f85c01accc782a877fc70dbb5890e360bce52",
+      "source_lines": 244,
+      "reader_sha256": "08fcfe08543728a68770e1590bf7c9d99f7a3b14772ba7fd2e90c45e4020e878",
+      "reader_lines": 244,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "sources/proof.md",
+      "source_sha256": "abbece9632789d808def95bb14edba43b3bbc980dadd4edad3957f3ee90071a4",
+      "source_lines": 282,
+      "reader_sha256": "98ec4617ab6f6826102baef5ad974b68c1d2fde98fc0e6a8287b371b5d5a7d55",
+      "reader_lines": 284,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

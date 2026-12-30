@@ -1,0 +1,29 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "LumpSumPeriodicCorrectionNeverConstant.dca_correction_never_constant_never_analytic",
+    "LumpSumPeriodicCorrectionNeverConstant.correction_regular",
+    "LumpSumPeriodicCorrectionNeverConstant.harmonic_limsup",
+    "LumpSumPeriodicCorrectionNeverConstant.harmonics_nonzero",
+    "LumpSumPeriodicCorrectionNeverConstant.correction_not_analytic",
+    "LumpSumPeriodicCorrectionNeverConstant.limit_points_eq_interval",
+    "LumpSumPeriodicCorrectionNeverConstant.no_analytic_periodic_function",
+    "LumpSumPeriodicCorrectionNeverConstant.limitVar_facts",
+    "LumpSumPeriodicCorrectionNeverConstant.win_probability_expansion",
+    "LumpSumPeriodicCorrectionNeverConstant.win_probability_asymptotic",
+    "LumpSumPeriodicCorrectionNeverConstant.exists_unique_entire_solutions",
+    "LumpSumPeriodicCorrectionNeverConstant.wronskian_eq_one",
+    "LumpSumPeriodicCorrectionNeverConstant.laplace_limitVar",
+    "LumpSumPeriodicCorrectionNeverConstant.per_mul_self",
+    "LumpSumPeriodicCorrectionNeverConstant.per_harmonics",
+    "LumpSumPeriodicCorrectionNeverConstant.survProb_eq_centralWeight",
+    "LumpSumPeriodicCorrectionNeverConstant.chain_path_law"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

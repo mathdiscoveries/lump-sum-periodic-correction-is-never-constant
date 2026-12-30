@@ -1,0 +1,702 @@
+{
+  "definitions": [
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "entire",
+              "type": "Differentiable ℂ α"
+            },
+            {
+              "binder": "explicit",
+              "name": "zero",
+              "type": "α 0 = 1"
+            },
+            {
+              "binder": "explicit",
+              "name": "eqn",
+              "type": "∀ (z : ℂ), α (↑u * z) + α (z / ↑u) = 2 * Complex.exp z * α z",
+              "type_typed": "∀ (z : ℂ), α ((↑u : ℂ) * z) + α (z / (↑u : ℂ)) = 2 * Complex.exp z * α z"
+            }
+          ],
+          "name": "LumpSumPeriodicCorrectionNeverConstant.IsAlpha.mk",
+          "type": "∀ {u : ℝ} {α : ℂ → ℂ},\n  Differentiable ℂ α →\n    α 0 = 1 →\n      (∀ (z : ℂ), α (↑u * z) + α (z / ↑u) = 2 * Complex.exp z * α z) →\n        LumpSumPeriodicCorrectionNeverConstant.IsAlpha u α"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "entire",
+          "projection": "LumpSumPeriodicCorrectionNeverConstant.IsAlpha.entire",
+          "type": "Differentiable ℂ α"
+        },
+        {
+          "binder": "explicit",
+          "name": "zero",
+          "projection": "LumpSumPeriodicCorrectionNeverConstant.IsAlpha.zero",
+          "type": "α 0 = 1"
+        },
+        {
+          "binder": "explicit",
+          "name": "eqn",
+          "projection": "LumpSumPeriodicCorrectionNeverConstant.IsAlpha.eqn",
+          "type": "∀ (z : ℂ), α (↑u * z) + α (z / ↑u) = 2 * Complex.exp z * α z",
+          "type_typed": "∀ (z : ℂ), α ((↑u : ℂ) * z) + α (z / (↑u : ℂ)) = 2 * Complex.exp z * α z"
+        }
+      ],
+      "kind": "structure",
+      "name": "LumpSumPeriodicCorrectionNeverConstant.IsAlpha",
+      "type": "ℝ → (ℂ → ℂ) → Prop"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "entire",
+              "type": "Differentiable ℂ β"
+            },
+            {
+              "binder": "explicit",
+              "name": "zero",
+              "type": "β 0 = 0"
+            },
+            {
+              "binder": "explicit",
+              "name": "eqn",
+              "type": "∀ (z : ℂ), β (↑u * z) + β (z / ↑u) = 2 * Complex.exp z * β z - α (↑u * z) + α (z / ↑u)",
+              "type_typed": "∀ (z : ℂ), β ((↑u : ℂ) * z) + β (z / (↑u : ℂ)) = 2 * Complex.exp z * β z - α ((↑u : ℂ) * z) + α (z / (↑u : ℂ))"
+            }
+          ],
+          "name": "LumpSumPeriodicCorrectionNeverConstant.IsBeta.mk",
+          "type": "∀ {u : ℝ} {α β : ℂ → ℂ},\n  Differentiable ℂ β →\n    β 0 = 0 →\n      (∀ (z : ℂ), β (↑u * z) + β (z / ↑u) = 2 * Complex.exp z * β z - α (↑u * z) + α (z / ↑u)) →\n        LumpSumPeriodicCorrectionNeverConstant.IsBeta u α β"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "entire",
+          "projection": "LumpSumPeriodicCorrectionNeverConstant.IsBeta.entire",
+          "type": "Differentiable ℂ β"
+        },
+        {
+          "binder": "explicit",
+          "name": "zero",
+          "projection": "LumpSumPeriodicCorrectionNeverConstant.IsBeta.zero",
+          "type": "β 0 = 0"
+        },
+        {
+          "binder": "explicit",
+          "name": "eqn",
+          "projection": "LumpSumPeriodicCorrectionNeverConstant.IsBeta.eqn",
+          "type": "∀ (z : ℂ), β (↑u * z) + β (z / ↑u) = 2 * Complex.exp z * β z - α (↑u * z) + α (z / ↑u)",
+          "type_typed": "∀ (z : ℂ), β ((↑u : ℂ) * z) + β (z / (↑u : ℂ)) = 2 * Complex.exp z * β z - α ((↑u : ℂ) * z) + α (z / (↑u : ℂ))"
+        }
+      ],
+      "kind": "structure",
+      "name": "LumpSumPeriodicCorrectionNeverConstant.IsBeta",
+      "type": "ℝ → (ℂ → ℂ) → (ℂ → ℂ) → Prop"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "LumpSumPeriodicCorrectionNeverConstant.centralWeight",
+      "type": "ℕ → ℝ",
+      "value": "fun (n : ℕ) => ↑((n - 1).choose ((n - 1) / 2)) / 2 ^ (n - 1)",
+      "value_typed": "fun (n : ℕ) => (↑((n - 1).choose ((n - 1) / 2)) : ℝ) / 2 ^ (n - 1)"
+    },
+    {
+      "equations": [
+        {
+          "name": "LumpSumPeriodicCorrectionNeverConstant.chain.eq_1",
+          "statement": "∀ (ω : ℕ → (↑unitInterval : Type)), LumpSumPeriodicCorrectionNeverConstant.chain ω 0 = 0"
+        },
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "LumpSumPeriodicCorrectionNeverConstant.chain.eq_2",
+          "statement": "∀ (ω : ℕ → (↑unitInterval : Type)) (t : ℕ), LumpSumPeriodicCorrectionNeverConstant.chain ω t.succ = if (↑(ω t) : ℝ) ≤ ((↑(LumpSumPeriodicCorrectionNeverConstant.chain ω t) : ℝ) + 2) / (2 * (↑(LumpSumPeriodicCorrectionNeverConstant.chain ω t) : ℝ) + 2) then LumpSumPeriodicCorrectionNeverConstant.chain ω t + 1 else LumpSumPeriodicCorrectionNeverConstant.chain ω t - 1"
+        }
+      ],
+      "kind": "def",
+      "name": "LumpSumPeriodicCorrectionNeverConstant.chain",
+      "type": "(ℕ → ↑unitInterval) → ℕ → ℕ",
+      "type_typed": "(ℕ → (↑unitInterval : Type)) → ℕ → ℕ",
+      "value": "fun (ω : ℕ → ↑unitInterval) (x : ℕ) => Nat.brecOn x (LumpSumPeriodicCorrectionNeverConstant.chain._f ω)",
+      "value_typed": "fun (ω : ℕ → (↑unitInterval : Type)) (x : ℕ) => Nat.brecOn x (LumpSumPeriodicCorrectionNeverConstant.chain._f ω)"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ"
+      ],
+      "kind": "def",
+      "name": "LumpSumPeriodicCorrectionNeverConstant.correction",
+      "type": "ℝ → ℝ → ℝ",
+      "value": "fun (u s : ℝ) =>\n  ∫ (p : (ℕ → ↑unitInterval) × (ℕ → ↑unitInterval)),\n      ↑⌈s -\n            Real.logb u\n              (LumpSumPeriodicCorrectionNeverConstant.limitVar u p)⌉ ∂LumpSumPeriodicCorrectionNeverConstant.pairLaw -\n    s",
+      "value_typed": "fun (u s : ℝ) =>\n  ∫ (p : (ℕ → (↑unitInterval : Type)) × (ℕ → (↑unitInterval : Type))),\n      (↑⌈s - Real.logb u (LumpSumPeriodicCorrectionNeverConstant.limitVar u p)⌉ :\n        ℝ) ∂LumpSumPeriodicCorrectionNeverConstant.pairLaw -\n    s"
+    },
+    {
+      "kind": "def",
+      "name": "LumpSumPeriodicCorrectionNeverConstant.driveLaw",
+      "type": "MeasureTheory.Measure (ℕ → ↑unitInterval)",
+      "type_typed": "MeasureTheory.Measure (ℕ → (↑unitInterval : Type))",
+      "value": "MeasureTheory.Measure.infinitePi fun (x : ℕ) => MeasureTheory.volume"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℂ"
+      ],
+      "kind": "def",
+      "name": "LumpSumPeriodicCorrectionNeverConstant.harmonic",
+      "type": "ℝ → ℤ → ℂ",
+      "value": "fun (u : ℝ) (m : ℤ) =>\n  ∫ (s : ℝ) in 0..1,\n    ↑(LumpSumPeriodicCorrectionNeverConstant.correction u s) * Complex.exp (-(2 * ↑Real.pi * Complex.I * ↑m * ↑s))",
+      "value_typed": "fun (u : ℝ) (m : ℤ) =>\n  ∫ (s : ℝ) in 0..1,\n    (↑(LumpSumPeriodicCorrectionNeverConstant.correction u s) : ℂ) *\n      Complex.exp (-(2 * (↑Real.pi : ℂ) * Complex.I * (↑m : ℂ) * (↑s : ℂ)))"
+    },
+    {
+      "kind": "def",
+      "name": "LumpSumPeriodicCorrectionNeverConstant.limitVar",
+      "type": "ℝ → (ℕ → ↑unitInterval) × (ℕ → ↑unitInterval) → ℝ",
+      "type_typed": "ℝ → (ℕ → (↑unitInterval : Type)) × (ℕ → (↑unitInterval : Type)) → ℝ",
+      "value": "fun (u : ℝ) (p : (ℕ → ↑unitInterval) × (ℕ → ↑unitInterval)) =>\n  LumpSumPeriodicCorrectionNeverConstant.pathSum u p.1 + u⁻¹ * LumpSumPeriodicCorrectionNeverConstant.pathSum u p.2",
+      "value_typed": "fun (u : ℝ) (p : (ℕ → (↑unitInterval : Type)) × (ℕ → (↑unitInterval : Type))) =>\n  LumpSumPeriodicCorrectionNeverConstant.pathSum u p.1 + u⁻¹ * LumpSumPeriodicCorrectionNeverConstant.pathSum u p.2"
+    },
+    {
+      "kind": "def",
+      "name": "LumpSumPeriodicCorrectionNeverConstant.pairLaw",
+      "type": "MeasureTheory.Measure ((ℕ → ↑unitInterval) × (ℕ → ↑unitInterval))",
+      "type_typed": "MeasureTheory.Measure ((ℕ → (↑unitInterval : Type)) × (ℕ → (↑unitInterval : Type)))",
+      "value": "LumpSumPeriodicCorrectionNeverConstant.driveLaw.prod LumpSumPeriodicCorrectionNeverConstant.driveLaw"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "LumpSumPeriodicCorrectionNeverConstant.pathSum",
+      "type": "ℝ → (ℕ → ↑unitInterval) → ℝ",
+      "type_typed": "ℝ → (ℕ → (↑unitInterval : Type)) → ℝ",
+      "value": "fun (u : ℝ) (ω : ℕ → ↑unitInterval) => ∑' (t : ℕ), u ^ (-↑(LumpSumPeriodicCorrectionNeverConstant.chain ω t))",
+      "value_typed": "fun (u : ℝ) (ω : ℕ → (↑unitInterval : Type)) =>\n  ∑' (t : ℕ), u ^ (-(↑(LumpSumPeriodicCorrectionNeverConstant.chain ω t) : ℤ))"
+    },
+    {
+      "kind": "def",
+      "name": "LumpSumPeriodicCorrectionNeverConstant.per",
+      "type": "ℝ → (ℂ → ℂ) → (ℂ → ℂ) → ℝ → ℂ",
+      "value": "fun (u : ℝ) (α β : ℂ → ℂ) (x : ℝ) =>\n  ↑(Real.logb u x) + β ↑x / α ↑x + ∑' (k : ℕ), 1 / (α (↑u ^ k * ↑x) * α (↑u ^ (k + 1) * ↑x))",
+      "value_typed": "fun (u : ℝ) (α β : ℂ → ℂ) (x : ℝ) =>\n  (↑(Real.logb u x) : ℂ) + β (↑x : ℂ) / α (↑x : ℂ) +\n    ∑' (k : ℕ), 1 / (α ((↑u : ℂ) ^ k * (↑x : ℂ)) * α ((↑u : ℂ) ^ (k + 1) * (↑x : ℂ)))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "LumpSumPeriodicCorrectionNeverConstant.stepProb",
+      "type": "ℕ → ℕ → ℝ",
+      "value": "fun (i j : ℕ) => if j = i + 1 then (↑i + 2) / (2 * ↑i + 2) else if j + 1 = i then ↑i / (2 * ↑i + 2) else 0",
+      "value_typed": "fun (i j : ℕ) =>\n  if j = i + 1 then ((↑i : ℝ) + 2) / (2 * (↑i : ℝ) + 2) else if j + 1 = i then (↑i : ℝ) / (2 * (↑i : ℝ) + 2) else 0"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "LumpSumPeriodicCorrectionNeverConstant.survProb",
+      "type": "ℕ → ℝ",
+      "value": "fun (n : ℕ) =>\n  ↑(Nat.card { ω : Fin (n - 1) → Bool // ∀ t ∈ Finset.range n, 0 ≤ LumpSumPeriodicCorrectionNeverConstant.walk ω t }) /\n    2 ^ (n - 1)",
+      "value_typed": "fun (n : ℕ) =>\n  (↑(Nat.card { ω : Fin (n - 1) → Bool // ∀ t ∈ Finset.range n, 0 ≤ LumpSumPeriodicCorrectionNeverConstant.walk ω t }) :\n      ℝ) /\n    2 ^ (n - 1)"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ"
+      ],
+      "kind": "def",
+      "name": "LumpSumPeriodicCorrectionNeverConstant.theta",
+      "type": "ℝ → ℤ → ℝ",
+      "value": "fun (u : ℝ) (m : ℤ) => 2 * Real.pi * ↑m / Real.log u",
+      "value_typed": "fun (u : ℝ) (m : ℤ) => 2 * Real.pi * (↑m : ℝ) / Real.log u"
+    },
+    {
+      "kind": "def",
+      "name": "LumpSumPeriodicCorrectionNeverConstant.walk",
+      "type": "{N : ℕ} → (Fin N → Bool) → ℕ → ℤ",
+      "value": "fun {N : ℕ} (ω : Fin N → Bool) (t : ℕ) => ∑ i : Fin N, if ↑i < t then if ω i = true then 1 else -1 else 0",
+      "value_typed": "fun {N : ℕ} (ω : Fin N → Bool) (t : ℕ) => ∑ i : Fin N, if (↑i : ℕ) < t then if ω i = true then 1 else -1 else 0"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "LumpSumPeriodicCorrectionNeverConstant.winProbAt.eq_1",
+          "statement": "∀ (u x : ℝ) (n : ℕ), LumpSumPeriodicCorrectionNeverConstant.winProbAt u x n = (↑(Nat.card { ω : Fin (n - 1) → Bool // ∑ t ∈ Finset.range n, u ^ (-LumpSumPeriodicCorrectionNeverConstant.walk ω t) < x }) : ℝ) / 2 ^ (n - 1)"
+        }
+      ],
+      "kind": "def",
+      "name": "LumpSumPeriodicCorrectionNeverConstant.winProbAt",
+      "type": "ℝ → ℝ → ℕ → ℝ",
+      "value": "fun (u x : ℝ) (n : ℕ) =>\n  ↑(Nat.card\n        { ω : Fin (n - 1) → Bool //\n          ∑ t ∈ Finset.range n, u ^ (-LumpSumPeriodicCorrectionNeverConstant.walk ω t) < x }) /\n    2 ^ (n - 1)",
+      "value_typed": "fun (u x : ℝ) (n : ℕ) =>\n  (↑(Nat.card\n          { ω : Fin (n - 1) → Bool //\n            ∑ t ∈ Finset.range n, u ^ (-LumpSumPeriodicCorrectionNeverConstant.walk ω t) < x }) :\n      ℝ) /\n    2 ^ (n - 1)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.IsAlpha.mk",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.IsAlpha.rec",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.IsBeta.mk",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.IsBeta.rec",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.centralWeight",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.centralWeight",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.correction",
+      "details": [
+        "MeasureTheory.integral",
+        "Real.logb"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.correction_regular",
+      "details": [
+        "Real.logb"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.dca_correction_never_constant_never_analytic",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.dca_correction_never_constant_never_analytic",
+      "details": [
+        "Real.logb"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.harmonic",
+      "details": [
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.harmonic_limsup",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.harmonics_nonzero",
+      "details": [
+        "Real.logb"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.laplace_limitVar",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.laplace_limitVar",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.limitVar",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.limitVar_facts",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.limitVar_facts",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.limit_points_eq_interval",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.limit_points_eq_interval",
+      "details": [
+        "Real.logb"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.no_analytic_periodic_function",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.no_analytic_periodic_function",
+      "details": [
+        "Real.logb"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.pathSum",
+      "details": [
+        "tsum"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.per",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.per",
+      "details": [
+        "Real.logb",
+        "tsum"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.per_harmonics",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.per_harmonics",
+      "details": [
+        "MeasureTheory.integral",
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.per_mul_self",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.stepProb",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.survProb",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.survProb",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.survProb",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.theta",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.theta",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.winProbAt",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.winProbAt",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.winProbAt",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.win_probability_asymptotic",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.win_probability_asymptotic",
+      "details": [
+        "Real.logb",
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.win_probability_expansion",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.win_probability_expansion",
+      "details": [
+        "Real.logb"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "LumpSumPeriodicCorrectionNeverConstant.chain_path_law",
+      "statement": "∀ (n : ℕ) (y : ℕ → ℕ), y 0 = 0 → LumpSumPeriodicCorrectionNeverConstant.driveLaw {ω : ℕ → ↑unitInterval | ∀ t ≤ n, LumpSumPeriodicCorrectionNeverConstant.chain ω t = y t} = ENNReal.ofReal (∏ t ∈ Finset.range n, LumpSumPeriodicCorrectionNeverConstant.stepProb (y t) (y (t + 1)))",
+      "statement_sha256": "4eba883edf6f22fbd139ca3001f95a53f3c124f3de91dc84cc70d4b61d14b455",
+      "statement_typed": "∀ (n : ℕ) (y : ℕ → ℕ), y 0 = 0 → (LumpSumPeriodicCorrectionNeverConstant.driveLaw : Set (ℕ → (↑unitInterval : Type)) → ENNReal) {ω : ℕ → (↑unitInterval : Type) | ∀ t ≤ n, LumpSumPeriodicCorrectionNeverConstant.chain ω t = y t} = ENNReal.ofReal (∏ t ∈ Finset.range n, LumpSumPeriodicCorrectionNeverConstant.stepProb (y t) (y (t + 1)))"
+    },
+    {
+      "name": "LumpSumPeriodicCorrectionNeverConstant.correction_not_analytic",
+      "statement": "∀ (u : ℝ), 1 < u → ¬AnalyticOnNhd ℝ (LumpSumPeriodicCorrectionNeverConstant.correction u) Set.univ",
+      "statement_sha256": "147dd2184fe91c71bcf7a8e3a90a9c89996f4dc7fdf29ccf91b62fb3a8546380"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ"
+      ],
+      "name": "LumpSumPeriodicCorrectionNeverConstant.correction_regular",
+      "statement": "∀ (u : ℝ), 1 < u → (∀ (s : ℝ), MeasureTheory.Integrable (fun (p : (ℕ → ↑unitInterval) × (ℕ → ↑unitInterval)) => ↑⌈s - Real.logb u (LumpSumPeriodicCorrectionNeverConstant.limitVar u p)⌉) LumpSumPeriodicCorrectionNeverConstant.pairLaw) ∧ (∃ (C : ℝ), ∀ (s : ℝ), |LumpSumPeriodicCorrectionNeverConstant.correction u s| ≤ C) ∧ Continuous (LumpSumPeriodicCorrectionNeverConstant.correction u) ∧ Function.Periodic (LumpSumPeriodicCorrectionNeverConstant.correction u) 1",
+      "statement_sha256": "6b989ab98397f776acbcfb0ee61e7896d07d1355a401cbc482fe50bc03717b9b",
+      "statement_typed": "∀ (u : ℝ), 1 < u → (∀ (s : ℝ), MeasureTheory.Integrable (fun (p : (ℕ → (↑unitInterval : Type)) × (ℕ → (↑unitInterval : Type))) => (↑⌈s - Real.logb u (LumpSumPeriodicCorrectionNeverConstant.limitVar u p)⌉ : ℝ)) LumpSumPeriodicCorrectionNeverConstant.pairLaw) ∧ (∃ (C : ℝ), ∀ (s : ℝ), |LumpSumPeriodicCorrectionNeverConstant.correction u s| ≤ C) ∧ Continuous (LumpSumPeriodicCorrectionNeverConstant.correction u) ∧ Function.Periodic (LumpSumPeriodicCorrectionNeverConstant.correction u) 1"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "LumpSumPeriodicCorrectionNeverConstant.dca_correction_never_constant_never_analytic",
+      "statement": "∀ (u : ℝ), 1 < u → ∃ (H : ℝ → ℝ), Continuous H ∧ Function.Periodic H 1 ∧ (¬∃ (c : ℝ), ∀ (s : ℝ), H s = c) ∧ ¬AnalyticOnNhd ℝ H Set.univ ∧ Filter.Tendsto (fun (n : ℕ) => LumpSumPeriodicCorrectionNeverConstant.winProbAt u (↑n) n / LumpSumPeriodicCorrectionNeverConstant.survProb n - Real.logb u ↑n - H (Real.logb u ↑n)) Filter.atTop (nhds 0) ∧ ¬∃ (L : ℝ), Filter.Tendsto (fun (n : ℕ) => LumpSumPeriodicCorrectionNeverConstant.winProbAt u (↑n) n / LumpSumPeriodicCorrectionNeverConstant.survProb n - Real.logb u ↑n) Filter.atTop (nhds L)",
+      "statement_sha256": "c096a400f1df9a7e0e0311ecf9e96b54ed32e38e7b06daaf86db69a81c3de204",
+      "statement_typed": "∀ (u : ℝ), 1 < u → ∃ (H : ℝ → ℝ), Continuous H ∧ Function.Periodic H 1 ∧ (¬∃ (c : ℝ), ∀ (s : ℝ), H s = c) ∧ ¬AnalyticOnNhd ℝ H Set.univ ∧ Filter.Tendsto (fun (n : ℕ) => LumpSumPeriodicCorrectionNeverConstant.winProbAt u (↑n : ℝ) n / LumpSumPeriodicCorrectionNeverConstant.survProb n - Real.logb u (↑n : ℝ) - H (Real.logb u (↑n : ℝ))) Filter.atTop (nhds 0) ∧ ¬∃ (L : ℝ), Filter.Tendsto (fun (n : ℕ) => LumpSumPeriodicCorrectionNeverConstant.winProbAt u (↑n : ℝ) n / LumpSumPeriodicCorrectionNeverConstant.survProb n - Real.logb u (↑n : ℝ)) Filter.atTop (nhds L)"
+    },
+    {
+      "name": "LumpSumPeriodicCorrectionNeverConstant.exists_unique_entire_solutions",
+      "statement": "∀ (u : ℝ), 1 < u → (∃! α : ℂ → ℂ, LumpSumPeriodicCorrectionNeverConstant.IsAlpha u α) ∧ ∀ (α : ℂ → ℂ), LumpSumPeriodicCorrectionNeverConstant.IsAlpha u α → ∃! β : ℂ → ℂ, LumpSumPeriodicCorrectionNeverConstant.IsBeta u α β",
+      "statement_sha256": "c4c83773142eef45c09c74014135a49e5591971fbefeeffa07b5bb5d92efc81f"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "LumpSumPeriodicCorrectionNeverConstant.harmonic_limsup",
+      "statement": "∀ (u : ℝ), 1 < u → Filter.limsup (fun (m : ℕ) => ‖LumpSumPeriodicCorrectionNeverConstant.harmonic u ↑m‖ₑ ^ (1 / ↑m)) Filter.atTop = 1",
+      "statement_sha256": "e960978492b48e989e22c179ed2b99ef56c88e0f9f95a291481bb2cbab2f1950",
+      "statement_typed": "∀ (u : ℝ), 1 < u → Filter.limsup (fun (m : ℕ) => ‖LumpSumPeriodicCorrectionNeverConstant.harmonic u (↑m : ℤ)‖ₑ ^ (1 / (↑m : ℝ))) Filter.atTop = 1"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℂ",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "LumpSumPeriodicCorrectionNeverConstant.harmonics_nonzero",
+      "statement": "∀ (u : ℝ), 1 < u → {m : ℕ | 0 < m ∧ LumpSumPeriodicCorrectionNeverConstant.harmonic u ↑m ≠ 0}.Infinite ∧ (¬∃ (c : ℝ), ∀ (s : ℝ), LumpSumPeriodicCorrectionNeverConstant.correction u s = c) ∧ (¬∃ (N : ℕ) (c : ℤ → ℂ), ∀ (s : ℝ), ↑(LumpSumPeriodicCorrectionNeverConstant.correction u s) = ∑ k ∈ Finset.Icc (-↑N) ↑N, c k * Complex.exp (2 * ↑Real.pi * Complex.I * ↑k * ↑s)) ∧ ¬∀ t ∈ Set.Icc 0 1, LumpSumPeriodicCorrectionNeverConstant.pairLaw {p : (ℕ → ↑unitInterval) × (ℕ → ↑unitInterval) | Int.fract (Real.logb u (LumpSumPeriodicCorrectionNeverConstant.limitVar u p)) ≤ t} = ENNReal.ofReal t",
+      "statement_sha256": "73f76c64b6aef6905a1c77caca89707142f0fb5885adf3ddb0f228167b66f673",
+      "statement_typed": "∀ (u : ℝ), 1 < u → {m : ℕ | 0 < m ∧ LumpSumPeriodicCorrectionNeverConstant.harmonic u (↑m : ℤ) ≠ 0}.Infinite ∧ (¬∃ (c : ℝ), ∀ (s : ℝ), LumpSumPeriodicCorrectionNeverConstant.correction u s = c) ∧ (¬∃ (N : ℕ) (c : ℤ → ℂ), ∀ (s : ℝ), (↑(LumpSumPeriodicCorrectionNeverConstant.correction u s) : ℂ) = ∑ k ∈ Finset.Icc (-(↑N : ℤ)) (↑N : ℤ), c k * Complex.exp (2 * (↑Real.pi : ℂ) * Complex.I * (↑k : ℂ) * (↑s : ℂ))) ∧ ¬∀ t ∈ Set.Icc 0 1, (LumpSumPeriodicCorrectionNeverConstant.pairLaw : Set ((ℕ → (↑unitInterval : Type)) × (ℕ → (↑unitInterval : Type))) → ENNReal) {p : (ℕ → (↑unitInterval : Type)) × (ℕ → (↑unitInterval : Type)) | Int.fract (Real.logb u (LumpSumPeriodicCorrectionNeverConstant.limitVar u p)) ≤ t} = ENNReal.ofReal t"
+    },
+    {
+      "name": "LumpSumPeriodicCorrectionNeverConstant.laplace_limitVar",
+      "statement": "∀ (u : ℝ), 1 < u → ∀ (α : ℂ → ℂ), LumpSumPeriodicCorrectionNeverConstant.IsAlpha u α → ∀ (x : ℝ), 0 ≤ x → α ↑x ≠ 0 ∧ α (↑u * ↑x) ≠ 0 ∧ ↑(∫ (p : (ℕ → ↑unitInterval) × (ℕ → ↑unitInterval)), Real.exp (-(x * LumpSumPeriodicCorrectionNeverConstant.limitVar u p)) ∂LumpSumPeriodicCorrectionNeverConstant.pairLaw) = 1 / (α ↑x * α (↑u * ↑x))",
+      "statement_sha256": "0b0a4c7f71886c2f8445b6bfda1ca6973b13762c3c465f53f0c44f89a3221333",
+      "statement_typed": "∀ (u : ℝ), 1 < u → ∀ (α : ℂ → ℂ), LumpSumPeriodicCorrectionNeverConstant.IsAlpha u α → ∀ (x : ℝ), 0 ≤ x → α (↑x : ℂ) ≠ 0 ∧ α ((↑u : ℂ) * (↑x : ℂ)) ≠ 0 ∧ (↑(∫ (p : (ℕ → (↑unitInterval : Type)) × (ℕ → (↑unitInterval : Type))), Real.exp (-(x * LumpSumPeriodicCorrectionNeverConstant.limitVar u p)) ∂LumpSumPeriodicCorrectionNeverConstant.pairLaw) : ℂ) = 1 / (α (↑x : ℂ) * α ((↑u : ℂ) * (↑x : ℂ)))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "LumpSumPeriodicCorrectionNeverConstant.limitVar_facts",
+      "statement": "∀ (u : ℝ), 1 < u → (∀ᵐ (p : (ℕ → ↑unitInterval) × (ℕ → ↑unitInterval)) ∂LumpSumPeriodicCorrectionNeverConstant.pairLaw, (Summable fun (t : ℕ) => u ^ (-↑(LumpSumPeriodicCorrectionNeverConstant.chain p.1 t))) ∧ (Summable fun (t : ℕ) => u ^ (-↑(LumpSumPeriodicCorrectionNeverConstant.chain p.2 t))) ∧ 1 < LumpSumPeriodicCorrectionNeverConstant.limitVar u p) ∧ MeasureTheory.Integrable (LumpSumPeriodicCorrectionNeverConstant.limitVar u) LumpSumPeriodicCorrectionNeverConstant.pairLaw ∧ ∫ (p : (ℕ → ↑unitInterval) × (ℕ → ↑unitInterval)), LumpSumPeriodicCorrectionNeverConstant.limitVar u p ∂LumpSumPeriodicCorrectionNeverConstant.pairLaw = 2 * u * (u + 1) / (u - 1) ^ 2 ∧ ∀ (x : ℝ), LumpSumPeriodicCorrectionNeverConstant.pairLaw {p : (ℕ → ↑unitInterval) × (ℕ → ↑unitInterval) | LumpSumPeriodicCorrectionNeverConstant.limitVar u p = x} = 0",
+      "statement_sha256": "1bf36b48926692d5648b189a0266e6cebd479834766aa597f34e0d0189f40e13",
+      "statement_typed": "∀ (u : ℝ), 1 < u → (∀ᵐ (p : (ℕ → (↑unitInterval : Type)) × (ℕ → (↑unitInterval : Type))) ∂LumpSumPeriodicCorrectionNeverConstant.pairLaw, (Summable fun (t : ℕ) => u ^ (-(↑(LumpSumPeriodicCorrectionNeverConstant.chain p.1 t) : ℤ))) ∧ (Summable fun (t : ℕ) => u ^ (-(↑(LumpSumPeriodicCorrectionNeverConstant.chain p.2 t) : ℤ))) ∧ 1 < LumpSumPeriodicCorrectionNeverConstant.limitVar u p) ∧ MeasureTheory.Integrable (LumpSumPeriodicCorrectionNeverConstant.limitVar u) LumpSumPeriodicCorrectionNeverConstant.pairLaw ∧ ∫ (p : (ℕ → (↑unitInterval : Type)) × (ℕ → (↑unitInterval : Type))), LumpSumPeriodicCorrectionNeverConstant.limitVar u p ∂LumpSumPeriodicCorrectionNeverConstant.pairLaw = 2 * u * (u + 1) / (u - 1) ^ 2 ∧ ∀ (x : ℝ), (LumpSumPeriodicCorrectionNeverConstant.pairLaw : Set ((ℕ → (↑unitInterval : Type)) × (ℕ → (↑unitInterval : Type))) → ENNReal) {p : (ℕ → (↑unitInterval : Type)) × (ℕ → (↑unitInterval : Type)) | LumpSumPeriodicCorrectionNeverConstant.limitVar u p = x} = 0"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "LumpSumPeriodicCorrectionNeverConstant.limit_points_eq_interval",
+      "statement": "∀ (u : ℝ), 1 < u → {x : ℝ | MapClusterPt x Filter.atTop fun (n : ℕ) => LumpSumPeriodicCorrectionNeverConstant.winProbAt u (↑n) n / LumpSumPeriodicCorrectionNeverConstant.centralWeight n - Real.logb u ↑n} = LumpSumPeriodicCorrectionNeverConstant.correction u '' Set.Icc 0 1 ∧ (∃ (a : ℝ) (b : ℝ), a < b ∧ LumpSumPeriodicCorrectionNeverConstant.correction u '' Set.Icc 0 1 = Set.Icc a b) ∧ ¬∃ (L : ℝ), Filter.Tendsto (fun (n : ℕ) => LumpSumPeriodicCorrectionNeverConstant.winProbAt u (↑n) n / LumpSumPeriodicCorrectionNeverConstant.centralWeight n - Real.logb u ↑n) Filter.atTop (nhds L)",
+      "statement_sha256": "22af7bc93c1fd694aed21f65ee68bb0d976e0f682a25a093251b43f56778e121",
+      "statement_typed": "∀ (u : ℝ), 1 < u → {x : ℝ | MapClusterPt x Filter.atTop fun (n : ℕ) => LumpSumPeriodicCorrectionNeverConstant.winProbAt u (↑n : ℝ) n / LumpSumPeriodicCorrectionNeverConstant.centralWeight n - Real.logb u (↑n : ℝ)} = LumpSumPeriodicCorrectionNeverConstant.correction u '' Set.Icc 0 1 ∧ (∃ (a : ℝ) (b : ℝ), a < b ∧ LumpSumPeriodicCorrectionNeverConstant.correction u '' Set.Icc 0 1 = Set.Icc a b) ∧ ¬∃ (L : ℝ), Filter.Tendsto (fun (n : ℕ) => LumpSumPeriodicCorrectionNeverConstant.winProbAt u (↑n : ℝ) n / LumpSumPeriodicCorrectionNeverConstant.centralWeight n - Real.logb u (↑n : ℝ)) Filter.atTop (nhds L)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "LumpSumPeriodicCorrectionNeverConstant.no_analytic_periodic_function",
+      "statement": "∀ (u : ℝ), 1 < u → ¬∃ (T : ℝ → ℝ), AnalyticOnNhd ℝ T Set.univ ∧ Function.Periodic T 1 ∧ Filter.Tendsto (fun (n : ℕ) => LumpSumPeriodicCorrectionNeverConstant.winProbAt u (↑n) n / LumpSumPeriodicCorrectionNeverConstant.centralWeight n - Real.logb u ↑n - T (Real.logb u ↑n)) Filter.atTop (nhds 0)",
+      "statement_sha256": "14816222287d5617782eebc2a4347a20fa4475c6030d22c28e408b169921db79",
+      "statement_typed": "∀ (u : ℝ), 1 < u → ¬∃ (T : ℝ → ℝ), AnalyticOnNhd ℝ T Set.univ ∧ Function.Periodic T 1 ∧ Filter.Tendsto (fun (n : ℕ) => LumpSumPeriodicCorrectionNeverConstant.winProbAt u (↑n : ℝ) n / LumpSumPeriodicCorrectionNeverConstant.centralWeight n - Real.logb u (↑n : ℝ) - T (Real.logb u (↑n : ℝ))) Filter.atTop (nhds 0)"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℂ"
+      ],
+      "name": "LumpSumPeriodicCorrectionNeverConstant.per_harmonics",
+      "statement": "∀ (u : ℝ), 1 < u → ∀ (α β : ℂ → ℂ), LumpSumPeriodicCorrectionNeverConstant.IsAlpha u α → LumpSumPeriodicCorrectionNeverConstant.IsBeta u α β → ∀ (m : ℤ), m ≠ 0 → ∫ (w : ℝ) in 0..1, LumpSumPeriodicCorrectionNeverConstant.per u α β (u ^ w) * Complex.exp (-(2 * ↑Real.pi * Complex.I * ↑m * ↑w)) = Complex.Gamma (1 - Complex.I * ↑(LumpSumPeriodicCorrectionNeverConstant.theta u m)) * LumpSumPeriodicCorrectionNeverConstant.harmonic u (-m) ∧ LumpSumPeriodicCorrectionNeverConstant.harmonic u m = (∫ (p : (ℕ → ↑unitInterval) × (ℕ → ↑unitInterval)), ↑(LumpSumPeriodicCorrectionNeverConstant.limitVar u p) ^ (-(Complex.I * ↑(LumpSumPeriodicCorrectionNeverConstant.theta u m))) ∂LumpSumPeriodicCorrectionNeverConstant.pairLaw) / (2 * ↑Real.pi * Complex.I * ↑m)",
+      "statement_sha256": "93931add9681ff9d4db1fdf232d85bf32b47dfa8d4317f4d9fb807c5545e619d",
+      "statement_typed": "∀ (u : ℝ), 1 < u → ∀ (α β : ℂ → ℂ), LumpSumPeriodicCorrectionNeverConstant.IsAlpha u α → LumpSumPeriodicCorrectionNeverConstant.IsBeta u α β → ∀ (m : ℤ), m ≠ 0 → ∫ (w : ℝ) in 0..1, LumpSumPeriodicCorrectionNeverConstant.per u α β (u ^ w) * Complex.exp (-(2 * (↑Real.pi : ℂ) * Complex.I * (↑m : ℂ) * (↑w : ℂ))) = Complex.Gamma (1 - Complex.I * (↑(LumpSumPeriodicCorrectionNeverConstant.theta u m) : ℂ)) * LumpSumPeriodicCorrectionNeverConstant.harmonic u (-m) ∧ LumpSumPeriodicCorrectionNeverConstant.harmonic u m = (∫ (p : (ℕ → (↑unitInterval : Type)) × (ℕ → (↑unitInterval : Type))), (↑(LumpSumPeriodicCorrectionNeverConstant.limitVar u p) : ℂ) ^ (-(Complex.I * (↑(LumpSumPeriodicCorrectionNeverConstant.theta u m) : ℂ))) ∂LumpSumPeriodicCorrectionNeverConstant.pairLaw) / (2 * (↑Real.pi : ℂ) * Complex.I * (↑m : ℂ))"
+    },
+    {
+      "name": "LumpSumPeriodicCorrectionNeverConstant.per_mul_self",
+      "statement": "∀ (u : ℝ), 1 < u → ∀ (α β : ℂ → ℂ), LumpSumPeriodicCorrectionNeverConstant.IsAlpha u α → LumpSumPeriodicCorrectionNeverConstant.IsBeta u α β → ∀ (x : ℝ), 0 < x → (Summable fun (k : ℕ) => 1 / (α (↑u ^ k * ↑x) * α (↑u ^ (k + 1) * ↑x))) ∧ LumpSumPeriodicCorrectionNeverConstant.per u α β (u * x) = LumpSumPeriodicCorrectionNeverConstant.per u α β x",
+      "statement_sha256": "09d88477ef7a30374b242e3fe6e95494df3b6e97fbb584c47b6aaec664f2e151",
+      "statement_typed": "∀ (u : ℝ), 1 < u → ∀ (α β : ℂ → ℂ), LumpSumPeriodicCorrectionNeverConstant.IsAlpha u α → LumpSumPeriodicCorrectionNeverConstant.IsBeta u α β → ∀ (x : ℝ), 0 < x → (Summable fun (k : ℕ) => 1 / (α ((↑u : ℂ) ^ k * (↑x : ℂ)) * α ((↑u : ℂ) ^ (k + 1) * (↑x : ℂ)))) ∧ LumpSumPeriodicCorrectionNeverConstant.per u α β (u * x) = LumpSumPeriodicCorrectionNeverConstant.per u α β x"
+    },
+    {
+      "name": "LumpSumPeriodicCorrectionNeverConstant.survProb_eq_centralWeight",
+      "statement": "∀ (n : ℕ), 1 ≤ n → LumpSumPeriodicCorrectionNeverConstant.survProb n = LumpSumPeriodicCorrectionNeverConstant.centralWeight n",
+      "statement_sha256": "1cddd6d8be00ad4ef4135ff8a2c6809979145f10e3c624408690a383fb710879"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "LumpSumPeriodicCorrectionNeverConstant.win_probability_asymptotic",
+      "statement": "∀ (u : ℝ), 1 < u → Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => LumpSumPeriodicCorrectionNeverConstant.winProbAt u (↑n) n) fun (n : ℕ) => √(2 / Real.pi) * Real.logb u ↑n / √↑n",
+      "statement_sha256": "9043293c795723b60a365939cd4ed93e479e2f1a02556f2bb87520dc624d2da3",
+      "statement_typed": "∀ (u : ℝ), 1 < u → Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => LumpSumPeriodicCorrectionNeverConstant.winProbAt u (↑n : ℝ) n) fun (n : ℕ) => √(2 / Real.pi) * Real.logb u (↑n : ℝ) / √(↑n : ℝ)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "LumpSumPeriodicCorrectionNeverConstant.win_probability_expansion",
+      "statement": "∀ (u : ℝ), 1 < u → Filter.Tendsto (fun (n : ℕ) => LumpSumPeriodicCorrectionNeverConstant.winProbAt u (↑n) n / LumpSumPeriodicCorrectionNeverConstant.centralWeight n - (Real.logb u ↑n + LumpSumPeriodicCorrectionNeverConstant.correction u (Real.logb u ↑n))) Filter.atTop (nhds 0)",
+      "statement_sha256": "197a6cc4f6355c2cfae9ba942f5685ae5892dd93749504b7351b45db8b873953",
+      "statement_typed": "∀ (u : ℝ), 1 < u → Filter.Tendsto (fun (n : ℕ) => LumpSumPeriodicCorrectionNeverConstant.winProbAt u (↑n : ℝ) n / LumpSumPeriodicCorrectionNeverConstant.centralWeight n - (Real.logb u (↑n : ℝ) + LumpSumPeriodicCorrectionNeverConstant.correction u (Real.logb u (↑n : ℝ)))) Filter.atTop (nhds 0)"
+    },
+    {
+      "name": "LumpSumPeriodicCorrectionNeverConstant.wronskian_eq_one",
+      "statement": "∀ (u : ℝ), 1 < u → ∀ (α β : ℂ → ℂ), LumpSumPeriodicCorrectionNeverConstant.IsAlpha u α → LumpSumPeriodicCorrectionNeverConstant.IsBeta u α β → ∀ (z : ℂ), α (↑u * z) * α z + β (↑u * z) * α z - β z * α (↑u * z) = 1",
+      "statement_sha256": "538023ecb33a720a5f950618496d83e99d8aec5e31dfcd30d61fe8638d540c24",
+      "statement_typed": "∀ (u : ℝ), 1 < u → ∀ (α β : ℂ → ℂ), LumpSumPeriodicCorrectionNeverConstant.IsAlpha u α → LumpSumPeriodicCorrectionNeverConstant.IsBeta u α β → ∀ (z : ℂ), α ((↑u : ℂ) * z) * α z + β ((↑u : ℂ) * z) * α z - β z * α ((↑u : ℂ) * z) = 1"
+    }
+  ]
+}

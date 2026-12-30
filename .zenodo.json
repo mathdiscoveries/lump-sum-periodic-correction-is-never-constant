@@ -1,0 +1,113 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Periodic correction to the survival-normalized lump-sum win probability",
+  "description": "At each of n-1 independent steps a price is multiplied by u or 1/u with equal probability. Fix a real u > 1 and let cash earn zero. Let p_n be the probability that investing one unit at the first of n dates ends strictly ahead of investing 1/n at each date. Let b_n be the probability that the price stays at or above its start through the last date. As n tends to infinity through all integers, p_n/b_n - log_u(n) follows a continuous 1-periodic function H_u of log_u(n) up to a vanishing error. For every such u, H_u is nonconstant and fails to be real-analytic on the whole line. Its Fourier coefficients satisfy limsup |c_m|^(1/m) = 1 as m tends to positive infinity. Unique normalized entire solutions of two u-difference equations give the Laplace transform of the limiting random variable for x >= 0 and Fourier identities for every nonzero integer frequency. Lean proves 17 of 17 compared statements unconditionally. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "random walks",
+    "dollar cost averaging",
+    "log-periodic oscillation",
+    "q-difference equations",
+    "Fourier coefficients",
+    "math.PR",
+    "q-fin.MF",
+    "math.CA",
+    "MSC 2020: 60G50",
+    "MSC 2020: 39A13",
+    "MSC 2020: 91G10"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25797758",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/lump-sum-periodic-correction-is-never-constant",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2201.02975",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:0809.1864",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:0710.3687",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1609.07339",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1512.07262",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2112.09807",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2601.06074",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2610.19673",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1007/s00440-012-0437-0",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1214/aop/1024404297",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:0708.1739",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1304.7145",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1406.5695",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2111.03028",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}

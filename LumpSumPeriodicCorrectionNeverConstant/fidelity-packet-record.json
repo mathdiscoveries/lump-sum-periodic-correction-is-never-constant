@@ -1,0 +1,371 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "7f8036763641232c35fd0597cfd703574ea67bb35c1484b941109bdfb5b6e020",
+    "lake-manifest.json": "59309b5590e3c4d27428f8fdfe7c7d193d1ef743a0934660aaee5b5147031020",
+    "lakefile.toml": "8566e141dd2c54bde602aed4d48c3ca847ee4c0ea05897bbe984965cafadab99",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "1fba200f173f58259b2fd1adb9902a310dac86ffe0139b7b060910a8fb784848",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.IsAlpha.mk",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.IsAlpha.rec",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.IsBeta.mk",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.IsBeta.rec",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.centralWeight",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.centralWeight",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.correction",
+        "details": [
+          "MeasureTheory.integral",
+          "Real.logb"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.correction_regular",
+        "details": [
+          "Real.logb"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.dca_correction_never_constant_never_analytic",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.dca_correction_never_constant_never_analytic",
+        "details": [
+          "Real.logb"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.harmonic",
+        "details": [
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.harmonic_limsup",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.harmonics_nonzero",
+        "details": [
+          "Real.logb"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.laplace_limitVar",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.laplace_limitVar",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.limitVar",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.limitVar_facts",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.limitVar_facts",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.limit_points_eq_interval",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.limit_points_eq_interval",
+        "details": [
+          "Real.logb"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.no_analytic_periodic_function",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.no_analytic_periodic_function",
+        "details": [
+          "Real.logb"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.pathSum",
+        "details": [
+          "tsum"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.per",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.per",
+        "details": [
+          "Real.logb",
+          "tsum"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.per_harmonics",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.per_harmonics",
+        "details": [
+          "MeasureTheory.integral",
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.per_mul_self",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.stepProb",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.survProb",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.survProb",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.survProb",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.theta",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.theta",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.winProbAt",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.winProbAt",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.winProbAt",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.win_probability_asymptotic",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.win_probability_asymptotic",
+        "details": [
+          "Real.logb",
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.win_probability_expansion",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "LumpSumPeriodicCorrectionNeverConstant.win_probability_expansion",
+        "details": [
+          "Real.logb"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "LumpSumPeriodicCorrectionNeverConstant.chain_path_law": "∃ (n : ℕ) (y : ℕ → ℕ) (_ : y 0 = 0), True",
+      "LumpSumPeriodicCorrectionNeverConstant.correction_not_analytic": "∃ (u : ℝ) (_ : 1 < u), True",
+      "LumpSumPeriodicCorrectionNeverConstant.correction_regular": "∃ (u : ℝ) (_ : 1 < u), True",
+      "LumpSumPeriodicCorrectionNeverConstant.dca_correction_never_constant_never_analytic": "∃ (u : ℝ) (_ : 1 < u), True",
+      "LumpSumPeriodicCorrectionNeverConstant.exists_unique_entire_solutions": "∃ (u : ℝ) (_ : 1 < u), True",
+      "LumpSumPeriodicCorrectionNeverConstant.harmonic_limsup": "∃ (u : ℝ) (_ : 1 < u), True",
+      "LumpSumPeriodicCorrectionNeverConstant.harmonics_nonzero": "∃ (u : ℝ) (_ : 1 < u), True",
+      "LumpSumPeriodicCorrectionNeverConstant.laplace_limitVar": "∃ (u : ℝ) (_ : 1 < u) (α : ℂ → ℂ) (_ : LumpSumPeriodicCorrectionNeverConstant.IsAlpha u α) (x : ℝ) (_ : 0 ≤ x), True",
+      "LumpSumPeriodicCorrectionNeverConstant.limitVar_facts": "∃ (u : ℝ) (_ : 1 < u), True",
+      "LumpSumPeriodicCorrectionNeverConstant.limit_points_eq_interval": "∃ (u : ℝ) (_ : 1 < u), True",
+      "LumpSumPeriodicCorrectionNeverConstant.no_analytic_periodic_function": "∃ (u : ℝ) (_ : 1 < u), True",
+      "LumpSumPeriodicCorrectionNeverConstant.per_harmonics": "∃ (u : ℝ) (_ : 1 < u) (α : ℂ → ℂ) (β : ℂ → ℂ) (_ : LumpSumPeriodicCorrectionNeverConstant.IsAlpha u α) (_ : LumpSumPeriodicCorrectionNeverConstant.IsBeta u α β) (m : ℤ) (_ : m ≠ 0), True",
+      "LumpSumPeriodicCorrectionNeverConstant.per_mul_self": "∃ (u : ℝ) (_ : 1 < u) (α : ℂ → ℂ) (β : ℂ → ℂ) (_ : LumpSumPeriodicCorrectionNeverConstant.IsAlpha u α) (_ : LumpSumPeriodicCorrectionNeverConstant.IsBeta u α β) (x : ℝ) (_ : 0 < x), True",
+      "LumpSumPeriodicCorrectionNeverConstant.survProb_eq_centralWeight": "∃ (n : ℕ) (_ : 1 ≤ n), True",
+      "LumpSumPeriodicCorrectionNeverConstant.win_probability_asymptotic": "∃ (u : ℝ) (_ : 1 < u), True",
+      "LumpSumPeriodicCorrectionNeverConstant.win_probability_expansion": "∃ (u : ℝ) (_ : 1 < u), True",
+      "LumpSumPeriodicCorrectionNeverConstant.wronskian_eq_one": "∃ (u : ℝ) (_ : 1 < u) (α : ℂ → ℂ) (β : ℂ → ℂ) (_ : LumpSumPeriodicCorrectionNeverConstant.IsAlpha u α) (_ : LumpSumPeriodicCorrectionNeverConstant.IsBeta u α β) (z : ℂ), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "LumpSumPeriodicCorrectionNeverConstant.chain_path_law": "4eba883edf6f22fbd139ca3001f95a53f3c124f3de91dc84cc70d4b61d14b455",
+      "LumpSumPeriodicCorrectionNeverConstant.correction_not_analytic": "147dd2184fe91c71bcf7a8e3a90a9c89996f4dc7fdf29ccf91b62fb3a8546380",
+      "LumpSumPeriodicCorrectionNeverConstant.correction_regular": "6b989ab98397f776acbcfb0ee61e7896d07d1355a401cbc482fe50bc03717b9b",
+      "LumpSumPeriodicCorrectionNeverConstant.dca_correction_never_constant_never_analytic": "c096a400f1df9a7e0e0311ecf9e96b54ed32e38e7b06daaf86db69a81c3de204",
+      "LumpSumPeriodicCorrectionNeverConstant.exists_unique_entire_solutions": "c4c83773142eef45c09c74014135a49e5591971fbefeeffa07b5bb5d92efc81f",
+      "LumpSumPeriodicCorrectionNeverConstant.harmonic_limsup": "e960978492b48e989e22c179ed2b99ef56c88e0f9f95a291481bb2cbab2f1950",
+      "LumpSumPeriodicCorrectionNeverConstant.harmonics_nonzero": "73f76c64b6aef6905a1c77caca89707142f0fb5885adf3ddb0f228167b66f673",
+      "LumpSumPeriodicCorrectionNeverConstant.laplace_limitVar": "0b0a4c7f71886c2f8445b6bfda1ca6973b13762c3c465f53f0c44f89a3221333",
+      "LumpSumPeriodicCorrectionNeverConstant.limitVar_facts": "1bf36b48926692d5648b189a0266e6cebd479834766aa597f34e0d0189f40e13",
+      "LumpSumPeriodicCorrectionNeverConstant.limit_points_eq_interval": "22af7bc93c1fd694aed21f65ee68bb0d976e0f682a25a093251b43f56778e121",
+      "LumpSumPeriodicCorrectionNeverConstant.no_analytic_periodic_function": "14816222287d5617782eebc2a4347a20fa4475c6030d22c28e408b169921db79",
+      "LumpSumPeriodicCorrectionNeverConstant.per_harmonics": "93931add9681ff9d4db1fdf232d85bf32b47dfa8d4317f4d9fb807c5545e619d",
+      "LumpSumPeriodicCorrectionNeverConstant.per_mul_self": "09d88477ef7a30374b242e3fe6e95494df3b6e97fbb584c47b6aaec664f2e151",
+      "LumpSumPeriodicCorrectionNeverConstant.survProb_eq_centralWeight": "1cddd6d8be00ad4ef4135ff8a2c6809979145f10e3c624408690a383fb710879",
+      "LumpSumPeriodicCorrectionNeverConstant.win_probability_asymptotic": "9043293c795723b60a365939cd4ed93e479e2f1a02556f2bb87520dc624d2da3",
+      "LumpSumPeriodicCorrectionNeverConstant.win_probability_expansion": "197a6cc4f6355c2cfae9ba942f5685ae5892dd93749504b7351b45db8b873953",
+      "LumpSumPeriodicCorrectionNeverConstant.wronskian_eq_one": "538023ecb33a720a5f950618496d83e99d8aec5e31dfcd30d61fe8638d540c24"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "LumpSumPeriodicCorrectionNeverConstant"
+}

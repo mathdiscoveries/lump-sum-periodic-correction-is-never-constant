@@ -1,0 +1,549 @@
+'LumpSumPeriodicCorrectionNeverConstant.dca_correction_never_constant_never_analytic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.correction_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.harmonic_limsup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.harmonics_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.correction_not_analytic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.limit_points_eq_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.no_analytic_periodic_function' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.limitVar_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.win_probability_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.win_probability_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.exists_unique_entire_solutions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.wronskian_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.laplace_limitVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.per_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.per_harmonics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.survProb_eq_centralWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.chain_path_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Alive.succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.centralWeight_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.centralWeight_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.chain_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.chain_law_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.chain_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.chain_path_law_hypotheses' does not depend on any axioms
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.chain_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.chain_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.correction_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.correction_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.correction_not_analytic_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.correction_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.correction_regular_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.correction_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.dca_correction_never_constant_never_analytic_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.driveLaw_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.driveLaw_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.exists_unique_entire_solutions_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.harmonic_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.harmonic_limsup_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.harmonic_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.harmonics_nonzero_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.isAlpha_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.isAlpha_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.isBeta_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.isBeta_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.laplace_limitVar_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.limitVar_facts_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.limitVar_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.limitVar_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.limit_points_eq_interval_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.neg_one_le_logb_limitVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.no_analytic_periodic_function_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.pairLaw_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.pairLaw_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.pathSum_eq_zero_or_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.pathSum_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.pathSum_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.per_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.per_harmonics_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.per_mul_self_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.per_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.stepProb_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.stepProb_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.survProb_eq_centralWeight_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.survProb_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.survProb_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.theta_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.theta_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.walk_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.walk_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.winProbAt_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.winProbAt_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.winProbAt_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.win_probability_asymptotic_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.win_probability_expansion_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Sanity.wronskian_eq_one_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Stationary.C_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Stationary.damped_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Stationary.damped_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Stationary.le_damped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Stationary.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Stationary.ratio_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Stationary.super' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Stationary.two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.Stationary.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.aR_eqn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.aR_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.aR_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.aR_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.abs_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.addSum_cons_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.addSum_cons_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.addSum_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.addSum_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.addSum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.addSum_unitWeight_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ae_expLaw_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ae_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ae_logVar_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ae_logVar_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ae_one_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ae_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ae_sumE_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ae_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.alive_cons_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.alive_cons_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.alive_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.alphaCoeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.alphaCoeff_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.alphaCoeff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.alphaFn_ofReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.analytic_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.analytic_perR_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.atom_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.atom_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.atom_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.atom_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.avg_const_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.avg_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.avg_lowInd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.avg_lowInd_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.avg_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.avg_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.avg_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.avg_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.avg_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.avg_zero_fun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.bR_eqn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.bR_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.betaCoeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.betaFn_ofReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.card_eq_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ceil_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.centralWeight_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.chainFrom_path_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.chainFrom_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.chain_eq_chainFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.chr_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.chr_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.chr_logb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.chr_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.chr_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.chr_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.coe_expDens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.continuousOn_perR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.continuous_aR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.continuous_bR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.continuous_chr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.continuous_correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.continuous_ramp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.conv_diff_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.conv_potential_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.conv_small_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.correction_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.correction_frac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.count_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.dampStep_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.damped_duhamel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.damped_eq_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.damped_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.differentiable_powerSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.divisor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.downP_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.eq_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.exists_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.exists_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.exists_small_nhd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.expSum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.exp_add_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.exp_le_aR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.exp_mul_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.exp_neg_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.expansion_stay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.expl_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.expl_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.expl_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.frac_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.freeKer_add_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.freeKer_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.freeKer_le_stay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.freeKer_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.freeKer_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.freeKer_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.green_eqn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.green_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.green_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.green_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.growth_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.growth_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.growth_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.harmonic_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.harmonic_eq_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.hasDerivAt_chr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.hasSum_termErr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.homogeneous_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ind_cons_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ind_cons_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ind_le_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ind_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ind_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ind_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integrable_ceil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integrable_expLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integrable_expSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integrable_logVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integrable_log_expLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integrable_logb_expLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integrable_pathSumFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integral_chr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integral_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integral_expLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integral_exp_limitVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integral_ind_expLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integral_iteratedDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integral_pathSumFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integral_pathSumFrom_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integral_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integral_saw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integral_saw_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integral_sawtooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integral_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.integral_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.inv_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.inv_sqrt_le_stay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.isAlpha_alphaFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.isAlpha_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.isBeta_betaFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.isBeta_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killKer_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killKer_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killKer_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killKer_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killStep_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killStep_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killStep_inv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killStep_iterate_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killStep_iterate_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killStep_iterate_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killStep_iterate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killStep_iterate_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killStep_iterate_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killStep_iterate_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killStep_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killStep_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killStep_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.killStep_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.lapFrom_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.lapFrom_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.lapFrom_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.lapFrom_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.lapFrom_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.lapSol_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.lapSol_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.lapZ_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.lapZ_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.late_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.le_lowProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.le_minProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.le_stay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.le_surv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.limitVar_facts_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.limsup_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.lintegral_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.lintegral_sumE_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.live_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.local_deriv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.lowInd_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.lowInd_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.lowProb_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.lowProb_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measurableSet_le_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measurableSet_sumEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measurableSet_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measurable_ceil_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measurable_chainFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measurable_consSeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measurable_expDens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measurable_expSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measurable_limitVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measurable_logVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measurable_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measurable_pathSumFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measurable_saw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measurable_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measurable_sumE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measurable_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measurePreserving_consSeq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measure_pathSumFrom_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.measure_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.minProb_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.minProb_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.minProb_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.minProb_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.minProb_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.moment_eq_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.moment_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.moment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.move_consSeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.mul_freeKer_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.mul_stay_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.mul_stay_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.mul_surv_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.no_eventual_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.no_exp_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.no_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.no_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.norm_Gamma_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.norm_chr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.norm_harmonic_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.norm_sq_Gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.norm_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.not_alive_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.not_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.not_eventually_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.not_trig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.not_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.one_le_aR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.one_le_limsup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.one_le_pathSumFrom_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.one_le_stay_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.one_le_stay_sq_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.one_sub_lapFrom_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.pathSumFrom_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.pathSumFrom_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.pathSumFrom_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.pathSum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.perR_eq_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.perR_fourier_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.perR_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.per_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.per_harmonic_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.periodic_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.potential_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.pow_depth_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.pow_mul_exp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.powerSum_eqn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.powerSum_ofReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.powerSum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.psi_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.psi_real_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.psi_wronskian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.quo_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.quo_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ramp_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ramp_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ramp_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.ramp_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.recSeq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.recSeq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.rpow_logb_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.saw_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.saw_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.sq_mul_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.stay_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.stay_eq_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.stay_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.stay_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.stay_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.stay_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.stay_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.stay_sq_even_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.stay_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.stay_sq_mul_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.stay_sub_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.stay_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.stay_two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.stay_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.stepProb_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.stepProb_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.step_solution_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.strip_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.sumE_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.sumEvent_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.sum_atom_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.sum_eq_addSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.sum_inv_mul_sqrt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.sum_inv_sqrt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.sum_lapZ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.sum_lowInd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.sum_reflect_inv_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.summable_aR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.summable_exp_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.summable_lapZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.summable_norm_powerSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.summable_of_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.summable_powerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.summable_sq_mul_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.surv_eq_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.surv_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.surv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.surv_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.surv_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tail_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tendsto_along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tendsto_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tendsto_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tendsto_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tendsto_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tendsto_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tendsto_expl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tendsto_lapFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tendsto_logb_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tendsto_lowProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tendsto_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tendsto_quo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tendsto_realCdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tendsto_sqrt_mul_centralWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tendsto_stay_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tendsto_termErr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.tendsto_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.termErr_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.term_eq_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.term_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.theta_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.threshold_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.two_pi_I_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.uniform_deriv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.unitWeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.upP_add_downP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.upP_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.volume_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.volume_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.volume_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.walk_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.walk_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.wave_add_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.winProbAt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.wronskian_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.wt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LumpSumPeriodicCorrectionNeverConstant.wt_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,619 @@
+{
+  "schema_version": 2,
+  "sources_sha256": "b1d14ffc555ef5cb2be96ef8b7b0a259edb2c40f15f0949f187449383adc4ac3",
+  "discipline": "stat-ml",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 433,
+    "specification_definitions": 16,
+    "compared_theorems": 17,
+    "supporting": 416,
+    "note": "LumpSumPeriodicCorrectionNeverConstant/Verify.lean runs #print axioms on 433 declarations: the 17 library theorems that prove the statements compared in Challenge.lean and 416 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "is_main": true,
+      "informal_statement": "Invest one unit now, or 1/n at each of n dates, in an asset whose price moves by a factor u or 1/u\n> on fair coin flips. Divide the chance that investing at once wins by the chance that the price\n> stays at or above its start through date n-1. We prove that, for every u > 1, this ratio minus\n> log_u(n) never settles down: it follows a periodic function of log_u(n) that is never constant and\n> never real-analytic (locally a power series).",
+      "lean_theorem": "LumpSumPeriodicCorrectionNeverConstant.dca_correction_never_constant_never_analytic",
+      "lean_statement_sha256": "c096a400f1df9a7e0e0311ecf9e96b54ed32e38e7b06daaf86db69a81c3de204",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "LumpSumPeriodicCorrectionNeverConstant.Sanity.dca_correction_never_constant_never_analytic_hypotheses",
+      "justification": "Exact match. For every real u > 1, the theorem proves existence of a continuous 1-periodic H : R -> R (witnessed in Main.lean by correction u) that is neither constant nor real-analytic on all of R, such that winProbAt u n n / survProb n - Real.logb u n - H (Real.logb u n) -> 0 as n -> infinity, and such that winProbAt u n n / survProb n - Real.logb u n has no limit. Both winProbAt and survProb compute proportions over the 2^(n-1) equally likely sign sequences of length n - 1, with strict inequality for a win. No external theorems are taken as premises."
+    },
+    {
+      "id": "C2",
+      "is_main": true,
+      "informal_statement": "For every real u > 1, H_u is a bounded continuous 1-periodic function.",
+      "lean_theorem": "LumpSumPeriodicCorrectionNeverConstant.correction_regular",
+      "lean_statement_sha256": "6b989ab98397f776acbcfb0ee61e7896d07d1355a401cbc482fe50bc03717b9b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "LumpSumPeriodicCorrectionNeverConstant.Sanity.correction_regular_hypotheses",
+      "justification": "Exact match. For every real u > 1, correction_regular proves that the integrand p |-> ceil(s - Real.logb u (limitVar u p)) is Bochner-integrable with respect to pairLaw for every real s (so the expectation defining H_u(s) exists without hitting the integral fallback), and that correction u is bounded, continuous, and 1-periodic on R."
+    },
+    {
+      "id": "C3",
+      "is_main": true,
+      "informal_statement": "For u > 1 the Fourier coefficients c_m of H_u satisfy limsup |c_m|^(1/m) = 1 as m tends to plus infinity.",
+      "lean_theorem": "LumpSumPeriodicCorrectionNeverConstant.harmonic_limsup",
+      "lean_statement_sha256": "e960978492b48e989e22c179ed2b99ef56c88e0f9f95a291481bb2cbab2f1950",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "LumpSumPeriodicCorrectionNeverConstant.Sanity.harmonic_limsup_hypotheses",
+      "justification": "Exact match. For every real u > 1, harmonic_limsup proves Filter.limsup (fun m : N => ||harmonic u m||_e ^ (1 / (m : R))) Filter.atTop = 1 in ENNReal = [0, infinity], which for a nonnegative real sequence is equivalent to limsup_{m -> +infinity} |Hhat_u(m)|^{1/m} = 1."
+    },
+    {
+      "id": "C4",
+      "is_main": true,
+      "informal_statement": "Hhat_u(m) is nonzero for infinitely many m. In particular H_u is not constant and is not a\n> trigonometric polynomial, and the fractional part of log_u Z is not uniformly distributed on [0,1).",
+      "lean_theorem": "LumpSumPeriodicCorrectionNeverConstant.harmonics_nonzero",
+      "lean_statement_sha256": "73f76c64b6aef6905a1c77caca89707142f0fb5885adf3ddb0f228167b66f673",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "LumpSumPeriodicCorrectionNeverConstant.Sanity.harmonics_nonzero_hypotheses",
+      "justification": "Exact match. For every real u > 1, harmonics_nonzero proves all four parts: {m : N | 0 < m and harmonic u m != 0} is infinite; correction u is not constant; (correction u : R -> C) is not a finite period-1 trigonometric polynomial with complex coefficients; and Int.fract (Real.logb u (limitVar u p)) does not have the uniform distribution CDF ENNReal.ofReal t on [0, 1]."
+    },
+    {
+      "id": "C5",
+      "is_main": true,
+      "informal_statement": "H_u is not a real-analytic function on the real line.",
+      "lean_theorem": "LumpSumPeriodicCorrectionNeverConstant.correction_not_analytic",
+      "lean_statement_sha256": "147dd2184fe91c71bcf7a8e3a90a9c89996f4dc7fdf29ccf91b62fb3a8546380",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "LumpSumPeriodicCorrectionNeverConstant.Sanity.correction_not_analytic_hypotheses",
+      "justification": "Exact match. For every real u > 1, correction_not_analytic proves not AnalyticOnNhd R (correction u) Set.univ, denying real-analyticity on the whole real line."
+    },
+    {
+      "id": "C6",
+      "is_main": true,
+      "informal_statement": "The set of limit points of the sequence p_n/b_n - log_u n is the compact interval H_u([0,1]), and\n> this interval has positive length. So p_n/b_n - log_u n does not converge, for any u > 1.",
+      "lean_theorem": "LumpSumPeriodicCorrectionNeverConstant.limit_points_eq_interval",
+      "lean_statement_sha256": "22af7bc93c1fd694aed21f65ee68bb0d976e0f682a25a093251b43f56778e121",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "LumpSumPeriodicCorrectionNeverConstant.Sanity.limit_points_eq_interval_hypotheses",
+      "justification": "Exact match. For every real u > 1, limit_points_eq_interval proves that the set of cluster points {x : R | MapClusterPt x atTop (fun n => winProbAt u n n / centralWeight n - Real.logb u n)} equals correction u '' Set.Icc 0 1, that this image is a compact interval [a, b] with a < b, and that the sequence does not converge."
+    },
+    {
+      "id": "C7",
+      "is_main": true,
+      "informal_statement": "There is no real-analytic 1-periodic function T (in particular no constant T) with\n> p_n/b_n = log_u n + T(log_u n) + o(1) as n -> infinity through the integers.",
+      "lean_theorem": "LumpSumPeriodicCorrectionNeverConstant.no_analytic_periodic_function",
+      "lean_statement_sha256": "14816222287d5617782eebc2a4347a20fa4475c6030d22c28e408b169921db79",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "LumpSumPeriodicCorrectionNeverConstant.Sanity.no_analytic_periodic_function_hypotheses",
+      "justification": "Exact match. For every real u > 1, no_analytic_periodic_function proves that no T : R -> R with AnalyticOnNhd R T Set.univ and Function.Periodic T 1 satisfies winProbAt u n n / centralWeight n - Real.logb u n - T (Real.logb u n) -> 0 as n -> infinity through the natural numbers."
+    },
+    {
+      "id": "C8",
+      "is_main": true,
+      "informal_statement": "Z is almost surely finite, Z > 1, E Z = 2u(u+1)/(u-1)^2, P(Z = x) = 0 for every real x.",
+      "lean_theorem": "LumpSumPeriodicCorrectionNeverConstant.limitVar_facts",
+      "lean_statement_sha256": "1bf36b48926692d5648b189a0266e6cebd479834766aa597f34e0d0189f40e13",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "LumpSumPeriodicCorrectionNeverConstant.Sanity.limitVar_facts_hypotheses",
+      "justification": "Exact match. For every real u > 1, limitVar_facts proves that pairLaw-almost surely both series in pathSum u p.1 and pathSum u p.2 are summable and 1 < limitVar u p (accounting for the null set where real tsum falls back to 0), that limitVar u is Bochner-integrable with expectation 2 * u * (u + 1) / (u - 1)^2, and that pairLaw {p | limitVar u p = x} = 0 for every real x."
+    },
+    {
+      "id": "C9",
+      "is_main": true,
+      "informal_statement": "For u > 1, p_n/b_n = log_u(n) + H_u(log_u(n)) + o(1) as n tends to infinity through all integers.",
+      "lean_theorem": "LumpSumPeriodicCorrectionNeverConstant.win_probability_expansion",
+      "lean_statement_sha256": "197a6cc4f6355c2cfae9ba942f5685ae5892dd93749504b7351b45db8b873953",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "LumpSumPeriodicCorrectionNeverConstant.Sanity.win_probability_expansion_hypotheses",
+      "justification": "Exact match. For every real u > 1, win_probability_expansion proves winProbAt u n n / centralWeight n - (Real.logb u n + correction u (Real.logb u n)) -> 0 along Filter.atTop over N."
+    },
+    {
+      "id": "C10",
+      "is_main": true,
+      "informal_statement": "In particular p_n ~ sqrt(2/pi) log_u(n)/sqrt(n).",
+      "lean_theorem": "LumpSumPeriodicCorrectionNeverConstant.win_probability_asymptotic",
+      "lean_statement_sha256": "9043293c795723b60a365939cd4ed93e479e2f1a02556f2bb87520dc624d2da3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "LumpSumPeriodicCorrectionNeverConstant.Sanity.win_probability_asymptotic_hypotheses",
+      "justification": "Exact match. For every real u > 1, win_probability_asymptotic proves Asymptotics.IsEquivalent atTop (fun n : N => winProbAt u n n) (fun n : N => sqrt(2 / pi) * Real.logb u n / sqrt n)."
+    },
+    {
+      "id": "C11",
+      "is_main": true,
+      "informal_statement": "There are unique entire functions alpha, beta with alpha(0) = 1, beta(0) = 0 and, for all complex\n> z, alpha(uz) + alpha(z/u) = 2 e^z alpha(z),\n> beta(uz) + beta(z/u) = 2 e^z beta(z) - alpha(uz) + alpha(z/u).",
+      "lean_theorem": "LumpSumPeriodicCorrectionNeverConstant.exists_unique_entire_solutions",
+      "lean_statement_sha256": "c4c83773142eef45c09c74014135a49e5591971fbefeeffa07b5bb5d92efc81f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "LumpSumPeriodicCorrectionNeverConstant.Sanity.exists_unique_entire_solutions_hypotheses",
+      "justification": "Exact match. For every real u > 1, exists_unique_entire_solutions proves (exists! alpha : C -> C, IsAlpha u alpha) and (forall alpha, IsAlpha u alpha -> exists! beta : C -> C, IsBeta u alpha beta), where IsAlpha and IsBeta encode complex differentiability on all of C, initial values alpha(0) = 1 and beta(0) = 0, and both u-difference equations for all z in C; this is logically equivalent to existence and uniqueness of the pair (alpha, beta)."
+    },
+    {
+      "id": "C12",
+      "is_main": true,
+      "informal_statement": "They satisfy alpha(uz) alpha(z) + beta(uz) alpha(z) - beta(z) alpha(uz) = 1 identically.",
+      "lean_theorem": "LumpSumPeriodicCorrectionNeverConstant.wronskian_eq_one",
+      "lean_statement_sha256": "538023ecb33a720a5f950618496d83e99d8aec5e31dfcd30d61fe8638d540c24",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "LumpSumPeriodicCorrectionNeverConstant.Sanity.wronskian_eq_one_hypotheses",
+      "justification": "Exact match. For every real u > 1, every alpha, beta satisfying IsAlpha u alpha and IsBeta u alpha beta, and every z in C, wronskian_eq_one proves alpha (u * z) * alpha z + beta (u * z) * alpha z - beta z * alpha (u * z) = 1."
+    },
+    {
+      "id": "C13",
+      "is_main": true,
+      "informal_statement": "E e^{-xZ} = 1/(alpha(x) alpha(ux)) for x >= 0.",
+      "lean_theorem": "LumpSumPeriodicCorrectionNeverConstant.laplace_limitVar",
+      "lean_statement_sha256": "0b0a4c7f71886c2f8445b6bfda1ca6973b13762c3c465f53f0c44f89a3221333",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "LumpSumPeriodicCorrectionNeverConstant.Sanity.laplace_limitVar_hypotheses",
+      "justification": "Exact match. For every real u > 1, every alpha with IsAlpha u alpha, and every real x >= 0, laplace_limitVar proves alpha x != 0, alpha (u * x) != 0, and (integral p, Real.exp (-(x * limitVar u p)) dpairLaw : C) = 1 / (alpha x * alpha (u * x)); nonvanishing of the right-hand side also excludes the non-integrability fallback 0."
+    },
+    {
+      "id": "C14",
+      "is_main": true,
+      "informal_statement": "The function Per(x) = log_u x + beta(x)/alpha(x) + sum_{k>=0} 1/( alpha(u^k x) alpha(u^{k+1} x) ),\n> x > 0, satisfies Per(ux) = Per(x).",
+      "lean_theorem": "LumpSumPeriodicCorrectionNeverConstant.per_mul_self",
+      "lean_statement_sha256": "09d88477ef7a30374b242e3fe6e95494df3b6e97fbb584c47b6aaec664f2e151",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "LumpSumPeriodicCorrectionNeverConstant.Sanity.per_mul_self_hypotheses",
+      "justification": "Exact match. For every real u > 1, every alpha, beta satisfying IsAlpha u alpha and IsBeta u alpha beta, and every real x > 0, per_mul_self proves summability of the defining series k |-> 1 / (alpha (u^k * x) * alpha (u^(k+1) * x)) and the identity per u alpha beta (u * x) = per u alpha beta x."
+    },
+    {
+      "id": "C15",
+      "is_main": true,
+      "informal_statement": "For every nonzero integer m, with theta_m = 2 pi m / ln u and Gamma the Euler gamma function,\n> integral_0^1 Per(u^w) e^{-2 pi i m w} dw = Gamma(1 - i theta_m) Hhat_u(-m),\n> Hhat_u(m) = E[ Z^{-i theta_m} ] / (2 pi i m).",
+      "lean_theorem": "LumpSumPeriodicCorrectionNeverConstant.per_harmonics",
+      "lean_statement_sha256": "93931add9681ff9d4db1fdf232d85bf32b47dfa8d4317f4d9fb807c5545e619d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "LumpSumPeriodicCorrectionNeverConstant.Sanity.per_harmonics_hypotheses",
+      "justification": "Exact match. For every real u > 1, every alpha, beta satisfying IsAlpha u alpha and IsBeta u alpha beta, and every nonzero integer m, per_harmonics proves both identities: integral_0^1 per u alpha beta (u^w) * exp(-(2 * pi * I * m * w)) dw = Complex.Gamma (1 - I * theta u m) * harmonic u (-m) and harmonic u m = (integral p, (limitVar u p : C) ^ (-(I * theta u m)) dpairLaw) / (2 * pi * I * m)."
+    },
+    {
+      "id": "S1",
+      "is_main": false,
+      "informal_statement": "For n >= 1 the probability that the walk is nonnegative at the dates 0, ..., n-1 equals b_n = 2^(1-n) binom(n-1, floor((n-1)/2)).",
+      "lean_theorem": "LumpSumPeriodicCorrectionNeverConstant.survProb_eq_centralWeight",
+      "lean_statement_sha256": "1cddd6d8be00ad4ef4135ff8a2c6809979145f10e3c624408690a383fb710879",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "LumpSumPeriodicCorrectionNeverConstant.Sanity.survProb_eq_centralWeight_hypotheses",
+      "justification": "Exact match. For every natural number n >= 1, survProb_eq_centralWeight proves survProb n = centralWeight n, establishing that 2^(1-n) * binom(n-1, floor((n-1)/2)) equals the nonnegative-stay survival probability of the simple symmetric walk through date n - 1."
+    },
+    {
+      "id": "S2",
+      "is_main": false,
+      "informal_statement": "Y = (Y_t)_{t>=0} is the Markov chain on {0,1,2,...} with Y_0 = 0 that moves from j to j+1 with\n> probability (j+2)/(2j+2) and from j to j-1 with probability j/(2j+2).",
+      "lean_theorem": "LumpSumPeriodicCorrectionNeverConstant.chain_path_law",
+      "lean_statement_sha256": "4eba883edf6f22fbd139ca3001f95a53f3c124f3de91dc84cc70d4b61d14b455",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "LumpSumPeriodicCorrectionNeverConstant.Sanity.chain_path_law_hypotheses",
+      "justification": "Exact match. For every natural number n and every path y : N -> N with y 0 = 0, chain_path_law proves driveLaw {omega | forall t <= n, chain omega t = y t} = ENNReal.ofReal (prod_{t < n} stepProb (y t) (y (t + 1))), uniquely determining the finite-dimensional distributions of the Markov chain Y."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "LumpSumPeriodicCorrectionNeverConstant.survProb",
+      "discipline": "stat-ml",
+      "canonical_reference": "W. Feller, An Introduction to Probability Theory and Its Applications, Vol. I, Chapter III (Fluctuations in Coin Tossing and Random Walks); stated in this work's Definitions (Challenge.lean, survProb).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes n : N with no hypothesis (survProb_eq_centralWeight assumes 1 <= n). Divides Nat.card of the finite subtype {omega : Fin (n - 1) -> Bool // forall t in Finset.range n, 0 <= walk omega t} by 2 ^ (n - 1); truncated natural subtraction gives n - 1 = 0 when n = 0, where the subtype has cardinality 1 and the value is 1."
+    },
+    {
+      "decl": "LumpSumPeriodicCorrectionNeverConstant.walk",
+      "discipline": "stat-ml",
+      "canonical_reference": "W. Feller, An Introduction to Probability Theory and Its Applications, Vol. I, Chapter III (Fluctuations in Coin Tossing and Random Walks); stated in this work's Definitions (Challenge.lean, walk).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes {N : N}, omega : Fin N -> Bool, and t : N with no hypotheses, summing over i : Fin N the integer 1 if omega i is true and -1 if false whenever (i : N) < t, and 0 otherwise. For t > N all N indices are summed; for N = 0 or t = 0 the sum is 0."
+    },
+    {
+      "decl": "LumpSumPeriodicCorrectionNeverConstant.winProbAt",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work (Definitions; Challenge.lean, winProbAt).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes arbitrary u x : R and n : N with no hypotheses (win_probability_expansion, win_probability_asymptotic, limit_points_eq_interval, no_analytic_periodic_function, and dca_correction_never_constant_never_analytic assume 1 < u and take limits along atTop). Divides Nat.card of the finite subtype {omega : Fin (n - 1) -> Bool // sum_{t in Finset.range n} u ^ (-(walk omega t)) < x} (using strict inequality <, integer power zpow where 0 ^ k = 0 for nonzero k and 0 ^ 0 = 1, and truncated natural subtraction n - 1, which equals 0 at n = 0) by 2 ^ (n - 1)."
+    },
+    {
+      "decl": "LumpSumPeriodicCorrectionNeverConstant.correction",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work (Definitions; Challenge.lean, correction).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes arbitrary u s : R with no hypotheses (correction_regular assumes 1 < u and proves integrability of the integrand for every s : R). Subtracts s from the Bochner integral over pairLaw of (ceil(s - Real.logb u (limitVar u p)) : R); in Lean, Real.logb u y evaluates Real.log y / Real.log u (yielding 0 if Real.log u = 0 or y = 0), and the Bochner integral returns 0 when the integrand is not integrable."
+    },
+    {
+      "decl": "LumpSumPeriodicCorrectionNeverConstant.limitVar",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work (Definitions; Challenge.lean, limitVar).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes arbitrary u : R and p : (N -> unitInterval) x (N -> unitInterval) with no hypothesis on u (limitVar_facts assumes 1 < u). Evaluates pathSum u p.1 + u^(-1) * pathSum u p.2; in Lean, 0^(-1) = 0 if u = 0."
+    },
+    {
+      "decl": "LumpSumPeriodicCorrectionNeverConstant.pathSum",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work (Definitions; Challenge.lean, pathSum).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes arbitrary u : R and omega : N -> unitInterval with no hypothesis on u (limitVar_facts assumes 1 < u and proves almost-sure summability). Evaluates the real tsum over t : N of u ^ (-(chain omega t : Z)) (where 0 ^ k = 0 for nonzero k and 0 ^ 0 = 1 in Lean's zpow), which by Lean's tsum convention equals 0 whenever the series is not summable."
+    },
+    {
+      "decl": "LumpSumPeriodicCorrectionNeverConstant.chain",
+      "discipline": "stat-ml",
+      "canonical_reference": "J. W. Pitman, \"One-dimensional Brownian motion and the three-dimensional Bessel process\", Advances in Applied Probability 7 (1975), pp. 511-526 (discrete conditioned random walk); stated in this work's Definitions (Challenge.lean, chain).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Recursively maps omega : N -> unitInterval and t : N to N, starting at chain omega 0 = 0 and stepping from i = chain omega t to i + 1 when (omega t : R) <= ((i : R) + 2) / (2 * (i : R) + 2) and to truncated natural subtraction i - 1 otherwise. For every i : N the real denominator 2 * (i : R) + 2 is at least 2, and at i = 0 the threshold is 1 while (omega t : R) <= 1 by the unitInterval type, so the else branch is never taken at state 0."
+    },
+    {
+      "decl": "LumpSumPeriodicCorrectionNeverConstant.pairLaw",
+      "discipline": "stat-ml",
+      "canonical_reference": "P. R. Halmos, Measure Theory, Chapter VII, Section 35 (product measure on a Cartesian product); stated in this work's Definitions (Challenge.lean, pairLaw).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the product measure driveLaw.prod driveLaw on (N -> unitInterval) x (N -> unitInterval)."
+    },
+    {
+      "decl": "LumpSumPeriodicCorrectionNeverConstant.driveLaw",
+      "discipline": "stat-ml",
+      "canonical_reference": "P. R. Halmos, Measure Theory, Chapter VII, Section 38 (Infinite Dimensional Product Spaces); stated in this work's Definitions (Challenge.lean, driveLaw).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines Measure.infinitePi (fun _ : N => (volume : Measure unitInterval)) on N -> unitInterval, taking the countable product of the Lebesgue measure volume on unitInterval."
+    },
+    {
+      "decl": "LumpSumPeriodicCorrectionNeverConstant.harmonic",
+      "discipline": "stat-ml",
+      "canonical_reference": "Y. Katznelson, An Introduction to Harmonic Analysis, Chapter I, Section 1 (Fourier coefficients on the circle); stated in this work's Definitions (Challenge.lean, harmonic).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes arbitrary u : R and m : Z with no hypotheses (harmonic_limsup, harmonics_nonzero, and per_harmonics assume 1 < u, and per_harmonics additionally assumes m != 0). Evaluates the complex interval integral over s in 0..1 of (correction u s : C) * Complex.exp (-(2 * pi * Complex.I * m * s)), which returns 0 by Mathlib's intervalIntegral convention if the integrand is not interval-integrable."
+    },
+    {
+      "decl": "LumpSumPeriodicCorrectionNeverConstant.centralWeight",
+      "discipline": "stat-ml",
+      "canonical_reference": "W. Feller, An Introduction to Probability Theory and Its Applications, Vol. I, Chapter III (Fluctuations in Coin Tossing and Random Walks); stated in this work's Definitions (Challenge.lean, centralWeight).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes n : N with no hypothesis (survProb_eq_centralWeight assumes 1 <= n). Evaluates ((n - 1).choose ((n - 1) / 2) : R) / 2 ^ (n - 1) using truncated natural subtraction n - 1 (yielding 0 at n = 0, where the value is 1) and natural-number floor division (n - 1) / 2."
+    },
+    {
+      "decl": "LumpSumPeriodicCorrectionNeverConstant.IsBeta",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work (Theorem C; Challenge.lean, IsBeta).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Prop-valued structure taking arbitrary u : R and alpha beta : C -> C with no hypothesis on u (exists_unique_entire_solutions, wronskian_eq_one, per_mul_self, and per_harmonics assume 1 < u). Bundles Differentiable C beta, beta 0 = 0, and forall z : C, beta (u * z) + beta (z / u) = 2 * Complex.exp z * beta z - alpha (u * z) + alpha (z / u); when u = 0, Lean's complex division evaluates z / 0 = 0."
+    },
+    {
+      "decl": "LumpSumPeriodicCorrectionNeverConstant.IsAlpha",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work (Theorem C; Challenge.lean, IsAlpha).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Prop-valued structure taking arbitrary u : R and alpha : C -> C with no hypothesis on u (exists_unique_entire_solutions, wronskian_eq_one, laplace_limitVar, per_mul_self, and per_harmonics assume 1 < u). Bundles Differentiable C alpha, alpha 0 = 1, and forall z : C, alpha (u * z) + alpha (z / u) = 2 * Complex.exp z * alpha z; when u = 0, Lean's complex division evaluates z / 0 = 0."
+    },
+    {
+      "decl": "LumpSumPeriodicCorrectionNeverConstant.per",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work (Theorem C; Challenge.lean, per).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes arbitrary u : R, alpha beta : C -> C, and x : R with no hypotheses (per_mul_self assumes 1 < u, IsAlpha u alpha, IsBeta u alpha beta, and 0 < x, and proves summability of the series; per_harmonics assumes 1 < u, IsAlpha u alpha, IsBeta u alpha beta, and m != 0). Evaluates (Real.logb u x : C) + beta x / alpha x + tsum_{k : N} 1 / (alpha (u ^ k * x) * alpha (u ^ (k + 1) * x)); in Lean, complex division by 0 returns 0, Real.logb u x returns 0 when Real.log u = 0 or x = 0, and tsum returns 0 if the series is not summable."
+    },
+    {
+      "decl": "LumpSumPeriodicCorrectionNeverConstant.theta",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work (Theorem C; Challenge.lean, theta).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes arbitrary u : R and m : Z with no hypotheses (per_harmonics assumes 1 < u and m != 0). Evaluates 2 * pi * m / Real.log u; in Lean, division by Real.log u = 0 (at u in {-1, 0, 1}) returns 0."
+    },
+    {
+      "decl": "LumpSumPeriodicCorrectionNeverConstant.stepProb",
+      "discipline": "stat-ml",
+      "canonical_reference": "J. W. Pitman, \"One-dimensional Brownian motion and the three-dimensional Bessel process\", Advances in Applied Probability 7 (1975), pp. 511-526 (transition probabilities of the simple symmetric walk conditioned to stay positive); stated in this work's Definitions (Challenge.lean, stepProb).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Takes i j : N with no hypotheses and returns ((i : R) + 2) / (2 * i + 2) if j = i + 1, (i : R) / (2 * i + 2) if j + 1 = i, and 0 otherwise. For every i : N the real denominator 2 * i + 2 is at least 2, and the condition j + 1 = i avoids natural subtraction."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.IsAlpha",
+      "kind": "division_operator",
+      "justification": "Complex division z / u in IsAlpha.eqn is non-degenerate in every theorem taking IsAlpha u alpha (exists_unique_entire_solutions, wronskian_eq_one, laplace_limitVar, per_mul_self, per_harmonics), each of which assumes hu : 1 < u so (u : C) != 0."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.IsAlpha.mk",
+      "kind": "division_operator",
+      "justification": "Constructor mirrors IsAlpha.eqn's z / u; every theorem constructing or consuming IsAlpha u alpha assumes 1 < u, so (u : C) != 0."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.IsAlpha.rec",
+      "kind": "division_operator",
+      "justification": "Recursor mirrors IsAlpha.eqn's z / u; every theorem eliminating IsAlpha u alpha assumes 1 < u, so (u : C) != 0."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.IsBeta",
+      "kind": "division_operator",
+      "justification": "Complex division z / u in IsBeta.eqn is non-degenerate in every theorem taking IsBeta u alpha beta (exists_unique_entire_solutions, wronskian_eq_one, per_mul_self, per_harmonics), each of which assumes hu : 1 < u so (u : C) != 0."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.IsBeta.mk",
+      "kind": "division_operator",
+      "justification": "Constructor mirrors IsBeta.eqn's z / u; every theorem constructing or consuming IsBeta u alpha beta assumes 1 < u, so (u : C) != 0."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.IsBeta.rec",
+      "kind": "division_operator",
+      "justification": "Recursor mirrors IsBeta.eqn's z / u; every theorem eliminating IsBeta u alpha beta assumes 1 < u, so (u : C) != 0."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.centralWeight",
+      "kind": "division_operator",
+      "justification": "Real denominator 2 ^ (n - 1) is strictly positive for all n : N, and natural division (n - 1) / 2 is exact floor division floor((n - 1) / 2) matching b_n."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.centralWeight",
+      "kind": "nat_truncating_sub",
+      "justification": "Natural subtraction n - 1 is exact for all n >= 1; survProb_eq_centralWeight explicitly assumes 1 <= n, and all asymptotic theorems evaluate centralWeight along Filter.atTop where n >= 1 eventually."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.chain",
+      "kind": "division_operator",
+      "justification": "Real denominator 2 * (chain omega t : R) + 2 is at least 2 for every state in N, so division by 0 never occurs."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.chain",
+      "kind": "nat_truncating_sub",
+      "justification": "At state 0, the upward threshold is (0 + 2) / (2 * 0 + 2) = 1, and every coordinate (omega t : R) in unitInterval satisfies (omega t : R) <= 1, so the else branch chain omega t - 1 is unreachable at state 0 (confirmed by Sanity.chain_one and chain_path_law)."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.correction",
+      "kind": "junk_value_api",
+      "justification": "For u > 1, limitVar_facts proves 1 < limitVar u p almost surely (keeping Real.logb u (limitVar u p) strictly inside its valid domain a.s.), and correction_regular proves Bochner integrability of p |-> ceil(s - Real.logb u (limitVar u p)) for every s : R, preventing the integral fallback 0."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.correction_regular",
+      "kind": "junk_value_api",
+      "justification": "Hypothesis hu : 1 < u and limitVar_facts ensure limitVar u p > 1 pairLaw-a.s., so Real.logb u (limitVar u p) is evaluated in its positive domain almost surely."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.dca_correction_never_constant_never_analytic",
+      "kind": "division_operator",
+      "justification": "Divisor survProb n equals centralWeight n = stay (n - 1) > 0 for all n >= 1 (by survProb_eq_centralWeight), and the limit is taken along Filter.atTop."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.dca_correction_never_constant_never_analytic",
+      "kind": "junk_value_api",
+      "justification": "Hypothesis hu : 1 < u gives Real.log u > 0, and n >= 1 eventually along Filter.atTop, so Real.logb u n stays in its valid domain along atTop."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.dca_correction_never_constant_never_analytic",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: the subtraction operators in the statement are on R (not N)."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.harmonic",
+      "kind": "junk_value_api",
+      "justification": "For u > 1, correction_regular proves correction u is continuous on R, so the integrand s |-> (correction u s : C) * exp(-(2 * pi * I * m * s)) is continuous and hence IntervalIntegrable on [0, 1], preventing the intervalIntegral fallback 0."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.harmonic_limsup",
+      "kind": "division_operator",
+      "justification": "Division 1 / (m : R) occurs inside Filter.limsup along Filter.atTop, so m = 0 does not affect the limsup and m >= 1 has (m : R) > 0."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.harmonics_nonzero",
+      "kind": "junk_value_api",
+      "justification": "Hypothesis hu : 1 < u and limitVar_facts ensure limitVar u p > 1 pairLaw-a.s., so Real.logb u (limitVar u p) is well-defined almost surely."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.laplace_limitVar",
+      "kind": "division_operator",
+      "justification": "The theorem explicitly proves alpha x != 0 and alpha (u * x) != 0 as conjuncts, so the complex denominator alpha x * alpha (u * x) is nonzero."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.laplace_limitVar",
+      "kind": "junk_value_api",
+      "justification": "For u > 1 and x >= 0, p |-> Real.exp (-(x * limitVar u p)) is measurable and bounded in (0, 1] pairLaw-a.s. on probability space pairLaw (hence integrable), and the proved nonvanishing value 1 / (alpha x * alpha (u * x)) rules out the non-integrability fallback 0."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.limitVar",
+      "kind": "division_operator",
+      "justification": "Inversion u^(-1) is non-degenerate under hu : 1 < u in every theorem involving limitVar."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.limitVar_facts",
+      "kind": "division_operator",
+      "justification": "Hypothesis hu : 1 < u implies (u - 1) ^ 2 > 0, so the denominator is strictly positive."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.limitVar_facts",
+      "kind": "junk_value_api",
+      "justification": "The theorem explicitly proves Integrable (limitVar u) pairLaw as a conjunct, ensuring the Bochner integral does not hit its fallback 0."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.limitVar_facts",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: u - 1 is real subtraction on R, not natural subtraction."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.limit_points_eq_interval",
+      "kind": "division_operator",
+      "justification": "centralWeight n > 0 for every n : N, so division by centralWeight n is always non-degenerate."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.limit_points_eq_interval",
+      "kind": "junk_value_api",
+      "justification": "Hypothesis hu : 1 < u gives Real.log u > 0, and n >= 1 eventually along Filter.atTop, so Real.logb u n stays in its positive domain for cluster points and limits along atTop."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.limit_points_eq_interval",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: the subtraction in the statement is on R, not N."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.no_analytic_periodic_function",
+      "kind": "division_operator",
+      "justification": "centralWeight n > 0 for every n : N, so division by centralWeight n is always non-degenerate."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.no_analytic_periodic_function",
+      "kind": "junk_value_api",
+      "justification": "Hypothesis hu : 1 < u gives Real.log u > 0, and n >= 1 eventually along Filter.atTop, so Real.logb u n stays in its valid domain along atTop."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.no_analytic_periodic_function",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: the subtraction operators in the statement are on R, not N."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.pathSum",
+      "kind": "junk_value_api",
+      "justification": "For u > 1, limitVar_facts proves that the series in pathSum u p.1 and pathSum u p.2 are pairLaw-a.s. summable, so the tsum fallback 0 occurs only on a measure-zero set."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.per",
+      "kind": "division_operator",
+      "justification": "For u > 1, IsAlpha u alpha, and x > 0, laplace_limitVar proves alpha (u ^ k * x) != 0 for all k : N (including k = 0), so every complex division in per is non-degenerate."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.per",
+      "kind": "junk_value_api",
+      "justification": "For u > 1 and x > 0, Real.logb u x is in its positive domain, and per_mul_self explicitly proves Summable of the series in per, preventing the tsum fallback 0."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.per_harmonics",
+      "kind": "division_operator",
+      "justification": "Hypothesis hm : m != 0 together with Real.pi_ne_zero and Complex.I_ne_zero ensures the complex denominator 2 * pi * I * m is nonzero."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.per_harmonics",
+      "kind": "junk_value_api",
+      "justification": "For u > 1 and m != 0, w |-> per u alpha beta (u ^ w) * exp(-(2 * pi * I * m * w)) is continuous on [0, 1] (hence IntervalIntegrable), and p |-> (limitVar u p : C) ^ (-(I * theta u m)) is measurable with norm 1 pairLaw-a.s. on probability space pairLaw (hence Bochner-integrable)."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.per_mul_self",
+      "kind": "division_operator",
+      "justification": "For u > 1, IsAlpha u alpha, and x > 0, laplace_limitVar guarantees alpha (u ^ k * x) != 0 and alpha (u ^ (k + 1) * x) != 0 for every k : N, so all complex denominators are nonzero."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.stepProb",
+      "kind": "division_operator",
+      "justification": "For every i : N, the real denominator 2 * i + 2 is at least 2, so division by 0 never occurs."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.survProb",
+      "kind": "division_operator",
+      "justification": "The denominator 2 ^ (n - 1) is strictly positive for all n : N."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.survProb",
+      "kind": "junk_value_api",
+      "justification": "Fin (n - 1) -> Bool is finite for every n : N, so the subtype is finite and Nat.card returns its exact cardinality without ever hitting the infinite-set fallback 0."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.survProb",
+      "kind": "nat_truncating_sub",
+      "justification": "Natural subtraction n - 1 is exact for n >= 1; survProb_eq_centralWeight assumes 1 <= n, and dca_correction_never_constant_never_analytic evaluates survProb along Filter.atTop where n >= 1 eventually."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.theta",
+      "kind": "division_operator",
+      "justification": "Under hu : 1 < u (assumed in per_harmonics), Real.log u > 0, so division by Real.log u is non-degenerate."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.theta",
+      "kind": "junk_value_api",
+      "justification": "Under hu : 1 < u (assumed in per_harmonics), u > 0 so Real.log u is evaluated strictly in its positive domain."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.winProbAt",
+      "kind": "division_operator",
+      "justification": "The denominator 2 ^ (n - 1) is strictly positive for all n : N."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.winProbAt",
+      "kind": "junk_value_api",
+      "justification": "Fin (n - 1) -> Bool is finite for every n : N, so the subtype is finite and Nat.card returns its exact cardinality without ever hitting the infinite-set fallback 0."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.winProbAt",
+      "kind": "nat_truncating_sub",
+      "justification": "Natural subtraction n - 1 is exact for n >= 1, and every theorem invoking winProbAt takes limits along Filter.atTop where n >= 1 eventually."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.win_probability_asymptotic",
+      "kind": "division_operator",
+      "justification": "pi > 0 and sqrt n > 0 for all n >= 1 along Filter.atTop, so both divisions 2 / pi and (...) / sqrt n are non-degenerate eventually."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.win_probability_asymptotic",
+      "kind": "junk_value_api",
+      "justification": "Under hu : 1 < u, Real.log u > 0, and along Filter.atTop we have n >= 2 eventually, so Real.logb u n > 0 and Real.sqrt n > 0 stay strictly inside their positive domains."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.win_probability_expansion",
+      "kind": "division_operator",
+      "justification": "centralWeight n > 0 for every n : N, so division by centralWeight n is always non-degenerate."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.win_probability_expansion",
+      "kind": "junk_value_api",
+      "justification": "Hypothesis hu : 1 < u gives Real.log u > 0, and n >= 1 eventually along Filter.atTop, so Real.logb u n stays in its positive domain along atTop."
+    },
+    {
+      "declaration": "LumpSumPeriodicCorrectionNeverConstant.win_probability_expansion",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: the subtraction in the statement is on R, not N."
+    }
+  ],
+  "shipped_source_files": 24
+}
