@@ -277,6 +277,6 @@ This completes the proof. QED
 ## Remarks
 
 1. *Scope.* The argument is qualitative: no lower bound for the length of H_u([0,1]) and no rate for the o(1) term is given. A small first Fourier coefficient alone gives no upper bound on the length of the image interval. Numerically |Hhat_u(1)| is about 4.0e-4 at u = 2 and 1.8e-6 at u = 1.5.
-2. *Why pi/2 is the exact barrier.* For fixed u, (8.3) and the gamma bound in Step 1 give |Perhat(m)| <= C_u |m|^(-1/2) exp(-pi|theta_m|/2) for m != 0. This upper bound implies that Per is real analytic in log x. The proof shows that it has no continuous extension, analytic inside, to a sector |arg z| <= pi/2 + delta that preserves Per(uz) = Per(z).
+2. *Why pi/2 is the exact barrier.* For fixed u, (8.3) and the gamma bound in Step 1 give |Perhat(m)| <= C_u |m|^(-1/2) exp(-pi|theta_m|/2) for m != 0, because |Hhat_u(-m)| <= 1/(2 pi |m|). This upper bound implies that Per is real analytic in log x. The proof shows that it has no continuous extension, analytic inside, to a sector |arg z| <= pi/2 + delta that preserves Per(uz) = Per(z).
 3. *Relation to earlier work.* Decomposition at the minimum, used in Part I, is a standard tool for exponential functionals of random walks, for example in Xu (arXiv:2201.02975) for a fixed functional.
 4. *Computation.* The paper’s `compute.py` checks the split at the first minimum by exact enumeration for u = 2 and 1 <= n <= 8. The numerical Fourier values in remark 1 are illustrative and play no role in the proof.

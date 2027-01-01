@@ -163,6 +163,6 @@ statement that serves the same purpose. The last column then says what Lean prov
 | Consequence 3 | proved | `exists_seq`, `tendsto_along`, `limit_points_eq_interval` |
 | Consequence 4 | proved | `eq_correction` (`T = H_u` for continuous `1`-periodic `T` with `p_n/b_n = log_u n + T(log_u n) + o(1)`), `no_analytic_periodic_function` |
 | Remark 1, numerical values | not formalized | They illustrate the size of `Ĥ_u(1)`. No claim uses them. |
-| Remark 2, coefficient bound | replaced | For nonzero indices the written proof obtains the endpoint rate `π/2` with a factor `1/√(abs m)` from (8.3) and the gamma estimate in Section 10, Step 1. For bounded harmonics, `coeff_bound` with `a = 0` gives decay at each rate `b < π/2`. Its strict hypothesis excludes the endpoint. |
+| Remark 2, coefficient bound | replaced | For nonzero indices the written proof obtains the endpoint rate `π/2` with a factor `1/√(abs m)` from (8.3), the bound `\|Ĥ_u(-m)\| ≤ 1/(2π\|m\|)` and the gamma estimate in Section 10, Step 1. Lean states neither that bound nor the endpoint rate. For bounded harmonics, `coeff_bound` with `a = 0` gives decay at each rate `b < π/2`. Its strict hypothesis excludes the endpoint. |
 | Remark 2, analyticity and sector obstruction | proved | `analytic_perR_exp` gives real analyticity of `Per(e^s)` in `s`. By `no_extension`, for `π/2 < ω < π` there is no continuous extension to `0 ≤ arg z ≤ ω` that is analytic inside and invariant under `z ↦ uz`. |
 | Remarks 3 and 4 | no step | They concern earlier work and numerical checks. |

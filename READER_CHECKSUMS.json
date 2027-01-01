@@ -448,7 +448,7 @@
     },
     {
       "path": "LumpSumPeriodicCorrectionNeverConstant/receipt.json",
-      "source_sha256": "c52561bd68bd4b10c83e926a63dd49730fad1f14ead982c3b6790867428c4e5c",
+      "source_sha256": "0186682e635cb4a4dd2e47fb729710c06f7493414c9fde77dbbaebbeb0e42595",
       "source_lines": 4754,
       "reader_sha256": "2c1bc587ef2f9b937f09ffad2c695213be2cfdacc953da07ddb067fca0894e43",
       "reader_lines": 4358,
