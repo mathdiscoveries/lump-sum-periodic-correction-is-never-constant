@@ -149,9 +149,9 @@ The question is self-posed. These works are related, and none is assumed in Lean
 - Konrad Kolesko, *Tail homogeneity of invariant measures of multidimensional stochastic recursions
   in a critical case*, [doi:10.1007/s00440-012-0437-0](https://doi.org/10.1007/s00440-012-0437-0).
   Invariant measures of multidimensional stochastic recursions in a critical case.
-- Sara Brofferio, Dariusz Buraczewski, "On unbounded invariant measures of stochastic dynamical systems" ([arXiv:1304.7145](https://arxiv.org/abs/1304.7145)).
-- Reda Chhaibi, "A note on a Poissonian functional and a $q$-deformed Dufresne identity" ([arXiv:1406.5695](https://arxiv.org/abs/1406.5695)).
-- Nina Gantert, Achim Klenke, "The tail of the length of an excursion in a trap of random size" ([arXiv:2111.03028](https://arxiv.org/abs/2111.03028)).
+- Sara Brofferio, Dariusz Buraczewski, "On unbounded invariant measures of stochastic dynamical systems" ([arXiv:1304.7145](https://arxiv.org/abs/1304.7145)). Affine recursions and related systems in the critical case E log A = 0. Theorem 1.1 shows that the invariant Radon measure behaves like dx/x at infinity when the law of log A is aperiodic. The price steps here are u and 1/u, so log A lies on a lattice and that hypothesis fails.
+- Reda Chhaibi, "A note on a Poissonian functional and a $q$-deformed Dufresne identity" ([arXiv:1406.5695](https://arxiv.org/abs/1406.5695)). Gives the law of the integral of q^(zeta_s) over s, for a simple continuous-time random walk zeta that drifts to infinity, through an inverse q-gamma variable. The sums in Z are exponential functionals of the same kind with q = 1/u, for the chain Y, whose step probabilities depend on its state.
+- Nina Gantert, Achim Klenke, "The tail of the length of an excursion in a trap of random size" ([arXiv:2111.03028](https://arxiv.org/abs/2111.03028)). For a biased random walk in a trap of geometrically distributed size, Theorem 1.1 shows that the tail of the excursion length, multiplied by a power of t, approaches a nonconstant multiplicatively periodic function. The correction H(log_u(n)) here is an oscillation of the same kind, for a different quantity.
 
 ## Verification
 
