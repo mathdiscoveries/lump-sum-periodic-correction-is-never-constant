@@ -1,7 +1,5 @@
 # Proof
 
-> This package omits the external script described here.
-
 Notation is that of `target.md`. Throughout u > 1 is fixed, N = n-1, L = log_u n, P and E refer to the walk X unless stated otherwise, and
 
 q(m) = 2^{-m} binom(m, floor(m/2)), so b_n = q(N).
@@ -248,7 +246,7 @@ Suppose, for a contradiction, that the limsup is less than 1. As H_u is real, |H
 
 |Perhat(m)| exp( (pi/2 + delta)|theta_m| ) <= C (1+|theta_m|)^{1/2} exp(-delta |theta_m|),
 
-which is summable. So w -> Per(u^w) is a continuous 1-periodic function with absolutely summable Fourier coefficients, and it is the sum of its Fourier series: Per(x) = sum_m Perhat(m) exp(i theta_m ln x). With ln z the principal logarithm, the series sum_m Perhat(m) exp(i theta_m ln z) converges uniformly on {z != 0 : |arg z| <= pi/2 + delta}, because |exp(i theta_m ln z)| = exp(-theta_m arg z). It defines an extension of Per, continuous on this closed sector and analytic in its interior, and Per(uz) = Per(z) because exp(i theta_m ln u) = 1.
+which is summable over m != 0. The remaining coefficient Perhat(0) = integral_0^1 Per(u^w) dw is a single finite number, because Per is continuous, and theta_0 = 0. So w -> Per(u^w) is a continuous 1-periodic function with absolutely summable Fourier coefficients, and it is the sum of its Fourier series: Per(x) = sum_m Perhat(m) exp(i theta_m ln x). With ln z the principal logarithm, the series sum_m Perhat(m) exp(i theta_m ln z) converges uniformly on {z != 0 : |arg z| <= pi/2 + delta}, because |exp(i theta_m ln z)| = exp(-theta_m arg z). It defines an extension of Per, continuous on this closed sector and analytic in its interior, and Per(uz) = Per(z) because exp(i theta_m ln u) = 1.
 
 **Step 2: the decaying solution.** Let omega = pi/2 + delta < pi and S = S_omega. Define psi(z) = eta(z) - Per(z)alpha(z) on S. It is continuous on S, analytic in the interior, agrees with (8.4) on the positive axis, and satisfies (6.1), since eta and alpha do and Per(uz) = Per(z/u) = Per(z). By (6.4) and Per(uz) = Per(z),
 
@@ -281,4 +279,4 @@ This completes the proof. QED
 1. *Scope.* The argument is qualitative: no lower bound for the length of H_u([0,1]) and no rate for the o(1) term is given. A small first Fourier coefficient alone gives no upper bound on the length of the image interval. Numerically |Hhat_u(1)| is about 4.0e-4 at u = 2 and 1.8e-6 at u = 1.5.
 2. *Why pi/2 is the exact barrier.* For fixed u, (8.3) and the gamma bound in Step 1 give |Perhat(m)| <= C_u |m|^(-1/2) exp(-pi|theta_m|/2) for m != 0. This upper bound implies that Per is real analytic in log x. The proof shows that it has no continuous extension, analytic inside, to a sector |arg z| <= pi/2 + delta that preserves Per(uz) = Per(z).
 3. *Relation to earlier work.* Decomposition at the minimum, used in Part I, is a standard tool for exponential functionals of random walks, for example in Xu (arXiv:2201.02975) for a fixed functional.
-4. *Computation.* The paper’s external script checks the split at the first minimum by exact enumeration for u = 2 and 1 <= n <= 8. The numerical Fourier values in remark 1 are illustrative and play no role in the proof.
+4. *Computation.* The paper’s `compute.py` checks the split at the first minimum by exact enumeration for u = 2 and 1 <= n <= 8. The numerical Fourier values in remark 1 are illustrative and play no role in the proof.
